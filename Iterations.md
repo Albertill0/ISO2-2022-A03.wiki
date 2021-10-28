@@ -15,3 +15,7 @@
 This is the inception phase. In this phase we are going to define the basic goals of the project. This phase will have a cost of 1000 €.
 
 First of all, it is neccessary to know the requirements in order to do a table containing the priorities and the estimated effort for every software engineering discipline (RADIT).
+
+Link with the work done: https://docs.google.com/document/d/1az3wbYe2s_u2WNwbb8xgWN6lUR077NuhPQPXVptcx-M/edit
+
+After identifying the requirements and doing the table with the priorities we get 563 hours in total for developing the whole project
