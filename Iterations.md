@@ -20,4 +20,5 @@ Link with the work done: [Requirements and Priority Table](https://docs.google.c
 
 After identifying the requirements and doing the table with the priorities we get 563 hours in total for developing the whole project.
 
-The cost of the whole project will be up to 14.075 euros.
+The cost of doing the use cases will be up to 14.075 euros(25*563).
+So, adding this to the cost of doing this iteration(1000€) plus the cost of the last iteration(2000€), we get the cost of the whole project is 17,075€.
