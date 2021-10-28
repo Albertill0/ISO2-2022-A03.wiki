@@ -15,4 +15,4 @@
 
 This is the inception phase. In this phase we are going to define the basic goals of the project. This phase will have a cost of 1000 €.
 
-First of all it is neccessary to know the requirements in order to do a table containing the priorities and the estimated effort for every software engineering discipline (RADIT).
+First of all, it is neccessary to know the requirements in order to do a table containing the priorities and the estimated effort for every software engineering discipline (RADIT).
