@@ -7,3 +7,6 @@
 * We are going to use MySQL database for storing all the data related with the proyect as we have previously experience with MYSQL Workbench.
 * The programming language used will be java 8.
 * Visual Paradigm will be really useful for the proyect management as it will allow us to generate different diagrams and generate code automatically, so a lot of time and for hence cost will be saved.
+
+
+# Iteration 0
