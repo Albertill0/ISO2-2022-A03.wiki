@@ -18,4 +18,4 @@ First of all, it is neccessary to know the requirements in order to do a table c
 
 Link with the work done: [Requirements and Priority Table](https://docs.google.com/document/d/1az3wbYe2s_u2WNwbb8xgWN6lUR077NuhPQPXVptcx-M/edit)
 
-After identifying the requirements and doing the table with the priorities we get 563 hours in total for developing the whole project
+After identifying the requirements and doing the table with the priorities we get 563 hours in total for developing the whole project.
