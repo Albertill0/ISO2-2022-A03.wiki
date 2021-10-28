@@ -13,7 +13,7 @@ For the second meeting we have had, we have **reviewed the user requirements** w
 # 28/10/2021
 For today's meeting we touched several points:
 
-- We agreed on that in order to alert a contact (which would have priority 10) , it depends on the modification of the state of a person. That means if person is positive on some disease, it will have to contact all persons that were with positive person.
+-We agreed on that in order to alert a contact (which would have priority 10) , it depends on the modification of the state of a person. That means if person is positive on some disease, it will have to contact all persons that were with positive person.
 
 -We arranged some conclusion about the list of patients. It should be imported from and external agent, so we decide to delete to use cases: add a patient and delete a patient (Those requirements don't depend on us).
 
