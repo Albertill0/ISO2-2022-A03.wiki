@@ -8,6 +8,6 @@ The requested software must have information control about **diseases, medicines
 
 # 22/10/2021
 
-For the second meeting we have had, we have **reviewed the user requirements** we have at the moment. As they were unappropiate formulated, we rewrote the document to correct them and add some requirements we missed.
+For the second meeting we have had, we have **reviewed the user requirements** we have at the moment. As they were inappropiate formulated, we rewrote the document to correct them and add some requirements we missed.
  
 # 28/10/2021
