@@ -1,3 +1,5 @@
+# Introduction
+
 * The developing team is composed of 6 persons with simillar skills and knowledge (so fragmentation is reduced).
 * The Life cycle that will be used is a combination of iterative and incremental (the development methodology is UDP).
 * As every worker have similar skills, they will have same salary, which is 25€/h.
@@ -10,3 +12,7 @@
 
 
 # Iteration 0
+
+This is the inception phase. In this phase we are going to define the basic goals of the project. This phase will have a cost of 1000 €.
+
+First of all it is neccessary to know the requirements in order to do a table containing the priorities and the estimated effort for every software engineering discipline (RADIT).
