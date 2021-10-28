@@ -30,5 +30,5 @@ For today's meeting we touched several points:
 -We ended the priority table.We obtained an estimation of hours that will take all use-cases in total. The estimation obtained is **about 560 hours**.
 
 
--We estimated costs as we said at iteration 0. As every person has a cost of 25 €/h and the estimated amount of hours is 560, the cost of the whole project is 14.075 euros.
+-We estimated costs as we said at iteration 0. As every person has a cost of 25 €/h and the estimated amount of hours is 560, the cost for the project is 14.075 euros. We should take into account costs of iteration 0 and last iteration (a sum of around 3.000 euros).
 
