@@ -32,3 +32,5 @@ For today's meeting we touched several points:
 
 -We estimated costs as we said at iteration 0. As every person has a cost of 25 €/h and the estimated amount of hours is 560, the cost for the project is 14.075 euros. We should take into account costs of iteration 0 and last iteration (a sum of around 3.000 euros).
 
+* 05/11/2021
+For today's session we spent some time at creating the needed diagrams to persist on our project. All requirements stated at iteration 0 were included in a requirement diagram. Then we decided to create the use-case diagram defining all actors that take part in the project as well as every use-case functionality they carry out. All diagrams were added to a new page dedicated exclusively to Visual Paradigm files, where we link every diagram done.
