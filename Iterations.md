@@ -1,3 +1,5 @@
+**In this page, we are going to cover the different iterations that we are developing. Each use case will be realized into one and only one iteration.**
+
 # Introduction
 
 * The developing team is composed of 6 persons with simillar skills and knowledge (so fragmentation is reduced).
