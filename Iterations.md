@@ -16,9 +16,9 @@ This is the inception phase. In this phase we are going to define the basic goal
 
 First of all, it is neccessary to know the requirements in order to do a table containing the priorities and the estimated effort for every software engineering discipline (RADIT).
 
-Link with the work done: [Requirements and Priority Table](https://docs.google.com/document/d/1az3wbYe2s_u2WNwbb8xgWN6lUR077NuhPQPXVptcx-M/edit)
-
 After identifying the requirements and doing the table with the priorities we get 563 hours in total for developing the whole project.
 
 The cost of doing the use cases will be up to 14.075 euros(25*563).
 So, adding this to the cost of doing this iteration(1000€) plus the cost of the last iteration(2000€), we get the cost of the whole project is 17,075€.
+
+**[Requirements and Priority Table](https://docs.google.com/document/d/1az3wbYe2s_u2WNwbb8xgWN6lUR077NuhPQPXVptcx-M/edit)**
