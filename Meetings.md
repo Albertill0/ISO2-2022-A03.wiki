@@ -13,21 +13,21 @@ For the second meeting we have had, we have **reviewed the user requirements** w
 # 28/10/2021
 For today's meeting we touched several points:
 
--We agreed on that in order to alert a contact (which would have priority 10) , it depends on the modification of the state of a person. That means if person is positive on some disease, it will have to contact all persons that were with positive person.
-
 -We arranged some conclusion about the list of patients. It should be imported from and external agent, so we decide to delete to use cases: add a patient and delete a patient (Those requirements don't depend on us).
 
--At First we had created two use cases that were 'Add a vaccine' and 'Delete a vaccine', but after having a good reading comprehension we only have one use case related to adding a 'record vaccine supply'. Its because of we are going to manage the supplies of a vaccine, we are not going to add a new vaccine or delete an existing one as this is not part of what we are required to do. Something similar happened to 'Modify campaign' use-case, that was eliminated as we were not asked to implement such a thing.
+-At first we created two use-cases that were 'Add a vaccine' and 'Delete a vaccine', but after having another reading we realized that we only have one use-case related to adding a 'record vaccine supply'. That is because we are going to manage the supplies of vaccines, we are not going to add a new vaccine or delete an existing one as this is not part of what we are required to do.
 
 -We concluded about the priority of each requirement, and the criterial applied is the next one:
-* The most important action that you have to do is logging to the system.
+* The most important action that we have to do is accessing to the system(FR1).
 * Then use-cases related to the addition of something to the system will have more priority than others.
 * The next one are use-cases related to 'modify something'.
 * For last but not least, the possibility of deleting or consulting something, that have the same priority.
 
--We debated about establishing the same priority for those cases that could be done independently one from another. For instance, we have 'List the diseases' and 'add a campaing', these two uses cases are totally independent, so we could have establish the same priority, but we decide to choose different priotities because we want finish each task before starting other.
+-We debated about establishing the same priority for those cases that could be done independently one from another. For instance, we have 'List the diseases' and 'add a campaing'. These two uses cases are totally independent, so we could have established the same priority. But we decided to choose different prioties because we see the project divided in different tasks(diseases, campaings, patients, vaccines and statistics) and we want to finish each task before starting another.
+
+-We agreed on that alerting a contact (FR10) depends on the modification of the state of a person(FR9). WHich means that if a person is positive on some disease, it will have to contact all persons that were with positive person. So FR9 has a higher priority than FR10.
  
--We ended the priority table.We obtained an estimation of hours that will take all use-cases in total. The estimation obtained is **about 560 hours**.
+-We ended the priority table and we obtained an estimation of hours that will take all use-cases in total. The estimation obtained is **about 560 hours**.
 
 
 -We estimated costs as we said at iteration 0. As every person has a cost of 25 €/h and the estimated amount of hours is 560, the cost for the project is 14.075 euros. We should take into account costs of iteration 0 and last iteration (a sum of around 3.000 euros).
