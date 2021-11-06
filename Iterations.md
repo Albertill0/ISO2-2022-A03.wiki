@@ -4,20 +4,22 @@
 
 * The developing team is composed of 6 persons with simillar skills and knowledge (so fragmentation can be reduced by assigning tasks to various resources).
 * Every worker has similar skills, knowledge and competence
-* Every worker will have the same cost: 25€/h.
+* Every worker will have the same cost: 25€/h. % consider a review on this
 * Each of the members will work 40 hours per week.
 * The Life cycle that will be used is a combination of iterative and incremental (the development methodology is UDP).
-* We estimate the we will need more less 2 months to finish the proyect.
+* We estimate we will need more less 2 months to finish the proyect. % Remember the deadline will be December 23th 
 * We are going to use MySQL database for storing all the data related with the proyect as we have previously experience with MYSQL Workbench.
 * The programming language used will be java 8.
 * Visual Paradigm will be really useful for the proyect management as it will allow us to generate different diagrams and generate code automatically, so a lot of time and for hence cost will be saved.
 
-
-# Iteration 0
+# Inception Phase
+## Iteration 0
 
 This is the inception phase. In this phase we are going to define the basic goals of the project. This phase will have a cost of 1000 €.
 
-First of all, it is neccessary to know the requirements in order to do a table containing the priorities and the estimated effort for every software engineering discipline (RADIT).
+First of all, it is neccessary to know __all__ the functional requirements 
+Once known the funcitonal requireents, it will be assimilated to one or several use case; an estimation of the efforts to achieve the results for the various disciplines (RADIT) will be produced; After that, we will priortizie  the use cases. 
+% in order to do a table containing the priorities and the estimated effort for every software engineering discipline (RADIT).
 
 After identifying the requirements and doing the table with the priorities we get 563 hours in total for developing the whole project.
 
