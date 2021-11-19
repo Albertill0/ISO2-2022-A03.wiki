@@ -37,7 +37,7 @@ For today's session we spent some time at creating the needed diagrams to persis
 
 
 # 19/11/2021
-We met to keep up working on the project. Not all integrants of the team assisted to the meeting. We have decided to spend a bit more time in the requirements stage to reduce the risks of having a failure in that step. Just in case of real need, we have the option to work in groups for the use-case developing but this option will be considered only as a last option. Although, we will assign all use-cases to the team members so each integrant will be in charge of developing 2 use-cases.
+We met to keep up working on the project. Not all integrants of the team assisted to the meeting. We have decided to spend a bit more time in the requirements stage to reduce the risks of having a failure in that step. Just in case of real need, we have the option to work in groups for the use-case developing but this option will be considered only as a last option. Although, we will assign all use-cases to the team members so each integrant will be in charge of developing two use-cases.
 We focused on planning the overlapping of use-cases. To achieve that overlapping, an excel chart was produced according to the RADIT model so we get the most accurate approximations for use-case modeling. Each box in the chart represent four hours of working.
 
 We previously stated that we would start with a use-case after finishing the current one. When assigning overlapping we realized that option consequently increased the time so much. We re-assigned priorities to use-cases adapting them to the overlapped model so we broke that decission we made at the beginning so use-cases can start after some of them have ended.
