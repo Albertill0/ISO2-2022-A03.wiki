@@ -34,3 +34,8 @@ For today's meeting we touched several points:
 
 # 05/11/2021
 For today's session we spent some time at creating the needed diagrams to persist on our project. All requirements stated at iteration 0 were included in a **requirement diagram**. Then we decided to create the **use-case diagram** defining all actors that take part in the project as well as every use-case functionality they carry out. All diagrams were added to a new page [Visual Paradigm](https://github.com/Albertill0/ISO2-2022-A03/wiki/VISUAL-PARADIGM) dedicated exclusively to Visual Paradigm files, where we link every diagram done.
+
+
+# 19/11/2021
+We met to keep up working on the project. Not all integrants of the team assisted to the meeting. We have decided to spend a bit more time in the requirements stage to reduce the risks of having a failure in that step. Just in case of real need, we have the option to work in groups for the use-case developing but this option will be considered only as a last option. Although, we will assign all use-cases to the team members so each integrant will be in charge of developing 2 use-cases.
+We focused on planning the overlapping of use-cases. To achieve that overlapping, an excel chart was produced according to the RADIT model so we get the most accurate approximations for use-case modeling. Each box in the chart represent four hours of working.
