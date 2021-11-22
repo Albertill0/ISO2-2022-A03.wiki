@@ -34,4 +34,4 @@ This iteration is related to the Use case 9.
 
 Several diagrams containing the principal and alternative scenarios related to this case were done
 
-**[VP Diagrams](https://drive.google.com/file/d/1iEBmVyxJfRT9L2YFou_uJg3PfoEWJWjl/view?usp=sharing)**
+**[VP Diagrams Iteration 1](https://drive.google.com/file/d/1iEBmVyxJfRT9L2YFou_uJg3PfoEWJWjl/view?usp=sharing)**
