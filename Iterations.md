@@ -32,6 +32,6 @@ So, adding this to the cost of doing this iteration(1000€) plus the cost of th
 
 This iteration is related to the Use case 9.
 
-Several diagrams containing the principal and alternative scenarios related to this case were done
+Several diagrams containing the principal and alternative scenarios related to this case were done.
 
 **[VP Diagrams Iteration 1](https://drive.google.com/file/d/1iEBmVyxJfRT9L2YFou_uJg3PfoEWJWjl/view?usp=sharing)**
