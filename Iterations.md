@@ -30,8 +30,11 @@ So, adding this to the cost of doing this iteration(1000€) plus the cost of th
 
 ## Iteration 1
 
-This iteration is related to the Use case 9.
+This iteration is related to the Use case 9. 
+The Use case 9 is to modify the state of a patient. The actor that modifies the state of a patient is the doctor.
 
-Several diagrams containing the principal and alternative scenarios related to this case were done.
+22/11/2021 
+
+Several diagrams related to the Requirements phase were done. In these diagrams, we identify the requirements and build the principal and alternative scenarios.
 
 **[VP Diagrams Iteration 1](https://drive.google.com/file/d/1iEBmVyxJfRT9L2YFou_uJg3PfoEWJWjl/view?usp=sharing)**
