@@ -27,3 +27,9 @@ The cost of doing the use cases will be up to 14.075 euros(25*563).
 So, adding this to the cost of doing this iteration(1000€) plus the cost of the last iteration(2000€), we get the cost of the whole project is 17,075€.
 
 **[Requirements, Priority Table and Use Cases](https://docs.google.com/document/d/1az3wbYe2s_u2WNwbb8xgWN6lUR077NuhPQPXVptcx-M/edit)**
+
+## Iteration 1
+
+This iteration is related to the Use case 9
+
+**[VP Diagrams](
