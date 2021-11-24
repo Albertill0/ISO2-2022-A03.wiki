@@ -39,7 +39,7 @@ Several diagrams related to the Requirements phase were done. In these diagrams,
 
 **[VP Diagrams Iteration 1](https://drive.google.com/file/d/1iEBmVyxJfRT9L2YFou_uJg3PfoEWJWjl/view?usp=sharing)**
 
-##Iteration 2 
+## Iteration 2 
 
 23/11/2021
 This iteration is related to Use-Case 2.
