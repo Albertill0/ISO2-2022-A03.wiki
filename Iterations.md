@@ -38,3 +38,10 @@ The Use case 9 is to modify the state of a patient. The actor that modifies the 
 Several diagrams related to the Requirements phase were done. In these diagrams, we identify the requirements and build the principal and alternative scenarios.
 
 **[VP Diagrams Iteration 1](https://drive.google.com/file/d/1iEBmVyxJfRT9L2YFou_uJg3PfoEWJWjl/view?usp=sharing)**
+
+##Iteration 2 
+
+23/11/2021
+This iteration is related to Use-Case 2.
+This use-case adds a new disease to the database if does not exist yes.
+If you click **[VP Diagrams Iteration 2](https://drive.google.com/file/d/1Mgaw5enopEoqQokkqcZ1DxZ-26uAq7Av/view?usp=sharing)** you can see the different diagrams related to this iteration's use-case.
