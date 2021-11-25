@@ -46,3 +46,9 @@ Several diagrams related to the Requirements phase were done. In these diagrams,
 This iteration is related to Use-Case 2.
 This use-case adds a new disease to the database if does not exist yes.
 If you click **[VP Diagrams Iteration 2](https://drive.google.com/file/d/1Mgaw5enopEoqQokkqcZ1DxZ-26uAq7Av/view?usp=sharing)** you can see the different diagrams related to this iteration's use-case.
+
+## Iteration 10
+
+25/11/2021.
+Iteration for Use-Case 10.
+This use-case is used to alert the relatives of a patient, uses the sescam database to get the relatives and needs authorization for use, click **[here]()** to see the VP diagrams.
