@@ -47,6 +47,16 @@ This iteration is related to Use-Case 2.
 This use-case adds a new disease to the database if does not exist yes.
 If you click **[VP Diagrams Iteration 2](https://drive.google.com/file/d/1Mgaw5enopEoqQokkqcZ1DxZ-26uAq7Av/view?usp=sharing)** you can see the different diagrams related to this iteration's use-case.
 
+## Iteration 6
+
+26/11/2021.
+
+Iteration for Use-Case 6.
+This use-case is used by Campaign Supervisors to insert new campaigns in a database so an inventory and catalogue is mantained.  **[Link here](https://drive.google.com/file/d/1JRknYXWZKjiJVpK0BreyyBpUudwsTuvE/view?usp=sharing)**
+
+Note: There are some things that are not clarified by the statement as who is the actor that will add these campaigns, so I guessed it's just a campaign supervisor. 
+Another thing was the information concerning the campaign, where I decided to choose: ID, name, cost, inital date, final date and efectiveness(measured as a float so it will be a percentage).
+
 ## Iteration 10
 
 25/11/2021.
