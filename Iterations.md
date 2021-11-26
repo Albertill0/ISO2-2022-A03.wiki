@@ -45,7 +45,7 @@ Several diagrams related to the Requirements phase were done. In these diagrams,
 
 This iteration is related to Use-Case 2.
 This use-case adds a new disease to the database if does not exist yes.
-If you click **[VP Diagrams Iteration 2](https://drive.google.com/file/d/1Mgaw5enopEoqQokkqcZ1DxZ-26uAq7Av/view?usp=sharing)** you can see the different diagrams related to this iteration's use-case. Click **[VP Diagrams Iteratio 2](https://drive.google.com/drive/folders/1QDNWjJdBnNp8JNuQFhRWeQXL3fDb84cVS?usp=sharing)** to see the implementation of the Use-case.
+If you click **[VP Diagrams Iteration 2](https://drive.google.com/file/d/1Mgaw5enopEoqQokkqcZ1DxZ-26uAq7Av/view?usp=sharing)** you can see the different diagrams related to this iteration's use-case. Click **[Implementation of Use-case 2](https://drive.google.com/drive/folders/1QDNWjJdBnNp8JNuQFhRWeQXL3fDb84cVS?usp=sharing)** to see the implementation of the Use-case.
 
 ## Iteration 6
 
