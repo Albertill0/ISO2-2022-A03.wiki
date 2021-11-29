@@ -34,7 +34,7 @@ So, adding this to the cost of doing this iteration(1000€) plus the cost of th
 
 This iteration is related to Use-Case 2.
 This use-case adds a new disease to the database if does not exist yes.
-If you click **[VP Diagrams Iteration 2](https://drive.google.com/file/d/1Mgaw5enopEoqQokkqcZ1DxZ-26uAq7Av/view?usp=sharing)** you can see the different diagrams related to this iteration's use-case. Click **[Implementation of Use-case 2](https://drive.google.com/drive/folders/1QDNWjJdBnNp8JNuQFhRWeQXL3fDb84cVS?usp=sharing)** to see the implementation of the Use-case.
+If you click **[VP Diagrams Iteration 2](https://drive.google.com/file/d/1Mgaw5enopEoqQokkqcZ1DxZ-26uAq7Av/view?usp=sharing)** you can see the different diagrams related to this iteration's use-case. Click **[Implementation of Use-case 2](https://drive.google.com/drive/folders/1GMPlwu2J5sTUfAUZresSpGJqNfUY3_BP?usp=sharing)** to see the implementation of the Use-case.
 
 ## Iteration 4
 
@@ -68,4 +68,4 @@ This use-case is used to alert the relatives of a patient, uses the sescam datab
 
 This iteration reflects the RADIT process of Use-case 5
 This use-case aims to list, if possible, all existing diseases from the database. By clicking **[here](https://drive.google.com/file/d/12EIREKqRtwUyRF-e98M0o9_NYY7Sj9ZY/view?usp=sharing)** you can access to the Visual Paradigm Diagrams.
-If you want to access to the implementation code of this iteration you can do it by clicking  **[code implementation](https://drive.google.com/drive/folders/11vmqDFQ24RNhc-Ii7hch2Rx0mjVsVoXb?usp=sharing)**
+If you want to access to the implementation code of this iteration you can do it by clicking  **[code implementation](https://drive.google.com/drive/folders/1V_bwGvtx_3rkeZ3our9xWRX83UvXSov2?usp=sharing)**
