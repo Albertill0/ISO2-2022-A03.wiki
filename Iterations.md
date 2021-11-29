@@ -28,7 +28,7 @@ So, adding this to the cost of doing this iteration(1000€) plus the cost of th
 
 **[Requirements, Priority Table and Use Cases](https://docs.google.com/document/d/1az3wbYe2s_u2WNwbb8xgWN6lUR077NuhPQPXVptcx-M/edit)**
 
-## Iteration 1
+## Iteration 4
 
 This iteration is related to the Use case 9. 
 The Use case 9 is to modify the state of a patient. The actor that modifies the state of a patient is the doctor.
@@ -37,7 +37,7 @@ The Use case 9 is to modify the state of a patient. The actor that modifies the 
 
 Several diagrams related to the Requirements phase were done. In these diagrams, we identify the requirements and build the principal and alternative scenarios.
 
-**[VP Diagrams Iteration 1](https://drive.google.com/file/d/1iEBmVyxJfRT9L2YFou_uJg3PfoEWJWjl/view?usp=sharing)**
+**[VP Diagrams Iteration 4](https://drive.google.com/file/d/1iEBmVyxJfRT9L2YFou_uJg3PfoEWJWjl/view?usp=sharing)**
 
 ## Iteration 2 
 
