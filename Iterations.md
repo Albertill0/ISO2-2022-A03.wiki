@@ -28,17 +28,6 @@ So, adding this to the cost of doing this iteration(1000€) plus the cost of th
 
 **[Requirements, Priority Table and Use Cases](https://docs.google.com/document/d/1az3wbYe2s_u2WNwbb8xgWN6lUR077NuhPQPXVptcx-M/edit)**
 
-## Iteration 4
-
-This iteration is related to the Use case 9. 
-The Use case 9 is to modify the state of a patient. The actor that modifies the state of a patient is the doctor.
-
-22/11/2021 
-
-Several diagrams related to the Requirements phase were done. In these diagrams, we identify the requirements and build the principal and alternative scenarios.
-
-**[VP Diagrams Iteration 4](https://drive.google.com/file/d/1iEBmVyxJfRT9L2YFou_uJg3PfoEWJWjl/view?usp=sharing)**
-
 ## Iteration 2 
 
 23/11/2021.
@@ -46,6 +35,15 @@ Several diagrams related to the Requirements phase were done. In these diagrams,
 This iteration is related to Use-Case 2.
 This use-case adds a new disease to the database if does not exist yes.
 If you click **[VP Diagrams Iteration 2](https://drive.google.com/file/d/1Mgaw5enopEoqQokkqcZ1DxZ-26uAq7Av/view?usp=sharing)** you can see the different diagrams related to this iteration's use-case. Click **[Implementation of Use-case 2](https://drive.google.com/drive/folders/1QDNWjJdBnNp8JNuQFhRWeQXL3fDb84cVS?usp=sharing)** to see the implementation of the Use-case.
+
+## Iteration 4
+
+This iteration is related to the Use case 9. 
+The Use case 9 is to modify the state of a patient. The actor that modifies the state of a patient is the doctor.
+
+Several diagrams related to the Requirements phase were done. In these diagrams, we identify the requirements and build the principal and alternative scenarios.
+
+**[VP Diagrams Iteration 4](https://drive.google.com/file/d/1iEBmVyxJfRT9L2YFou_uJg3PfoEWJWjl/view?usp=sharing)**
 
 ## Iteration 6
 
