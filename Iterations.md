@@ -61,3 +61,11 @@ Another thing was the information concerning the campaign, where I decided to ch
 
 Iteration for Use-Case 10.
 This use-case is used to alert the relatives of a patient, uses the sescam database to get the relatives and needs authorization for use, click **[here](https://drive.google.com/file/d/1MOD7XQGchgXyM1GmMIZfue8FDeKv5SmY/view?usp=sharing)** to see the VP diagrams.
+
+# Iteration 11
+
+29/11/2021
+
+This iteration reflects the RADIT process of Use-case 5
+This use-case aims to list, if possible, all existing diseases from the database. By clicking **[here](https://drive.google.com/file/d/12EIREKqRtwUyRF-e98M0o9_NYY7Sj9ZY/view?usp=sharing)** you can access to the Visual Paradigm Diagrams.
+If you want to access to the implementation code of this iteration you can do it by clicking  **[code implementation](https://drive.google.com/drive/folders/11vmqDFQ24RNhc-Ii7hch2Rx0mjVsVoXb?usp=sharing)**
