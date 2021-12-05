@@ -45,15 +45,37 @@ Several diagrams related to the Requirements phase were done. In these diagrams,
 
 **[VP Diagrams Iteration 4](https://drive.google.com/file/d/1iEBmVyxJfRT9L2YFou_uJg3PfoEWJWjl/view?usp=sharing)**
 
-## Iteration 6
+## Iteration 3
 
-26/11/2021.
+26/11/2021. Alejandro Gálvez Ruiz.
 
 Iteration for Use-Case 6.
-This use-case is used by Campaign Supervisors to insert new campaigns in a database so an inventory and catalogue is mantained.  **[Link here](https://drive.google.com/file/d/1JRknYXWZKjiJVpK0BreyyBpUudwsTuvE/view?usp=sharing)**
+This use-case is used by Campaign Supervisors to insert new campaigns in a database so an inventory and catalogue is mantained.  **[Link to the VP file here](https://drive.google.com/file/d/1JRknYXWZKjiJVpK0BreyyBpUudwsTuvE/view?usp=sharing)**
 
 Note: There are some things that are not clarified by the statement as who is the actor that will add these campaigns, so I guessed it's just a campaign supervisor. 
 Another thing was the information concerning the campaign, where I decided to choose: ID, name, cost, inital date, final date and efectiveness(measured as a float so it will be a percentage).
+
+## Iteration 8
+
+05/12/2021. Alejandro Gálvez Ruiz.
+
+Iteration for Use-Case 7.
+This use-case is used by Campaign Supervisors to delete campaigns stored in a database.
+**[Link to the VP file here](https://drive.google.com/file/d/1D9XWCE9jV3mdmlmYWmqqIcO4RlN52SBn/view?usp=sharing)**
+
+Note: As I was finishing this Use case and as I had previously done a similar one(UC6) concerning adding campaings, I realized that we could have joined those UC related to the same module. For example, those related to adding, deleting or listing campaigns have very similar diagram. 
+In fact, its class diagram is almost the same as they use the same classes with the except that some will have methods concerning adding and others about deleting or listing.
+However, others diagrams like sequence diagrams are a bit more different(even if they still use the same actors and classes) as they specify how each action works in particular.
+
+In conclusion, I realize that we could have done this in 2 ways:
+
+* The first one is as we did, dividing each "atomic" action in use cases. This will result in more use cases and smaller where estimated time for each will be lower but, it will produce a little redundancy as we will have different VP files with very similar class diagrams.
+
+* A second one where we join these actions so we assign each module to a single Use Case. This will result in less use cases but bigger. 
+This way each VP file would contain a common Class Diagram and many different sequence and communication diagrams for each action(delete, insert, list, etc...). So, there would not be no redundancy.
+
+As we are dealing with a simplified and not too big project this may be not a big problem. But in projects where possible actions are much bigger, in my opinion, origanizing the project as we did could lead to some problems as you could get lost in too many iterations and searching the diagram you want.
+Another disadventage, would be implementation of code. As we import it from Visual Paradigm directly form class diagrams, if they are redundant, the implementation of code would be very inefficient as we would had various iterations implementaing the same classes wasting, this way, a lot of time.
 
 ## Iteration 10
 
