@@ -41,3 +41,7 @@ We met to keep up working on the project. Not all integrants of the team assiste
 We focused on planning the overlapping of use-cases. To achieve that overlapping, an excel chart was produced according to the RADIT model so we get the most accurate approximations for use-case modeling. Each box in the chart represent four hours of working.
 
 As we satated in the iteration0 document, we identified different parts and assigned priorities depending on those parts (e.g a part would be adding a disease, modifying it, deleting it; another part would be creating and modifying campaigns; etc...) so, this way, we could not start with a part without finishing a previous part before. Today, we realized this would lead to a lot of delay. So we discarded this option and we decided to assign priorities in a most efficient way that it is explained in the iteration0 document.
+
+As plannification was finished, we distributed each use case in a way that you can observe in the Excel file. So, we stated that there will not be more group meeting by now and everybody will work individually on doing its iterations. 
+
+However, to establish a control about how everybody is going with their work, we decided to do a control meeting more or less on 06/12/2021
