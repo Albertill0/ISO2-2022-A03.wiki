@@ -45,3 +45,6 @@ As we satated in the iteration0 document, we identified different parts and assi
 As plannification was finished, we distributed each use case in a way that you can observe in the Excel file. So, we stated that there will not be more group meeting by now and everybody will work individually on doing its iterations. 
 
 However, to establish a control about how everybody is going with their work, we decided to do a control meeting more or less on 06/12/2021
+
+# 06/12/2021
+The whole team has reunited today. We discussed about the different use-cases done by the diferent teams, first decision has been to name the classes equally as we didn't called them the same. We have been discussing about all the use-cases fixing some minor issues
