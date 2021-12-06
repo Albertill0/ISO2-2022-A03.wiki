@@ -82,6 +82,11 @@ This way each VP file would contain a common Class Diagram and many different se
 As we are dealing with a simplified and not too big project this may be not a big problem. But in projects where possible actions are much bigger, in my opinion, origanizing the project as we did could lead to some problems as you could get lost in too many iterations and searching the diagram you want.
 Another disadventage, would be implementation of code. As we import it from Visual Paradigm directly form class diagrams, if they are redundant, the implementation of code would be very inefficient as we would had various iterations implementaing the same classes wasting, this way, a lot of time.
 
+## Iteration 9
+
+This is the iteration for Use-Case 8.
+This Use-Case is used by the campaign supervisor to get the list of past campaigns. **[Link to the VP file](https://drive.google.com/file/d/1iSRp7LtL8evmtI9H3DYgBAJtTs95CN4b/view?usp=sharing)**
+
 ## Iteration 10
 
 25/11/2021.
