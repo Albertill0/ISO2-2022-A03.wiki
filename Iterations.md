@@ -30,6 +30,8 @@ So, adding this to the cost of doing this iteration(1000€) plus the cost of th
 
 ## Iteration 1
 
+02/12/2021 - Andrés Castellanos Cantos
+
 This iteration is related to Use-Case 1, where user logs into de system. Clicking on the link will allow yo to access to the diagram. **[VP Diagram IT 1](https://drive.google.com/drive/folders/15JDLnRcwfdfV9QvaUT9-_OQz6Alf6pd_)**
 
 
