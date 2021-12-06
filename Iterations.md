@@ -55,6 +55,11 @@ This use-case is used by Campaign Supervisors to insert new campaigns in a datab
 Note: There are some things that are not clarified by the statement as who is the actor that will add these campaigns, so I guessed it's just a campaign supervisor. 
 Another thing was the information concerning the campaign, where I decided to choose: ID, name, cost, inital date, final date and efectiveness(measured as a float so it will be a percentage).
 
+## Iteration 5
+
+Iteration for Use-Case 11. 
+This use-case is used to record the vaccine supply.
+
 ## Iteration 8
 
 05/12/2021. Alejandro Gálvez Ruiz.
