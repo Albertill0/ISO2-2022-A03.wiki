@@ -28,6 +28,11 @@ So, adding this to the cost of doing this iteration(1000€) plus the cost of th
 
 **[Requirements, Priority Table and Use Cases](https://docs.google.com/document/d/1az3wbYe2s_u2WNwbb8xgWN6lUR077NuhPQPXVptcx-M/edit)**
 
+## Iteration 1
+
+This iteration is related to Use-Case 1, where user logs into de system. Clicking on the link will allow yo to access to the diagram. **[VP Diagram IT 1](https://drive.google.com/drive/folders/15JDLnRcwfdfV9QvaUT9-_OQz6Alf6pd_)**
+
+
 ## Iteration 2 
 
 23/11/2021.
