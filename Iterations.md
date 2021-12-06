@@ -99,7 +99,7 @@ This Use-Case is used by the campaign supervisor to get the list of past campaig
 25/11/2021.
 
 Iteration for Use-Case 10.
-This use-case is used to alert the relatives of a patient, uses the sescam database to get the relatives and needs authorization for use, click **[here](https://drive.google.com/file/d/1MOD7XQGchgXyM1GmMIZfue8FDeKv5SmY/view?usp=sharing)** to see the VP diagrams.
+This use-case is used to alert the relatives of a patient, uses the sescam database to get the relatives and needs authorization for use, click **[here](https://drive.google.com/file/d/1pvQ0m1HqrbMjBz31XHlHE-LkOJSUblZ_/view?usp=sharing)** to see the VP diagrams.
 
 ## Iteration 11
 
