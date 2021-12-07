@@ -83,7 +83,7 @@ The Use case 3 is to modify a disease from the SESCAM database. The actor respon
 
 Note: Throughout the project we have realized that is not even worth it to split the use case "maintenance of infectious diseases" in different use cases (add, modify, delete and list) as they are just really similar and it's simpler to add a new method to the class diagram instead of doing again whole class diagram but modifying one method. At least, we have consider the fact of doing first the add use case, and once it was implemented we started iterating with the use cases of modify, delete and list so we can reuse this diagram and perform small changes on it for obtaining the new diagrams.
 
-**[VP Diagrams Iteration 4](https://drive.google.com/file/d/1CN9fdo9jasdf6omUgvxKjk8TEB1dnd8I/view?usp=sharing)**
+**[VP Diagrams Iteration 7](https://drive.google.com/file/d/1CN9fdo9jasdf6omUgvxKjk8TEB1dnd8I/view?usp=sharing)**
 
 
 ## Iteration 8
