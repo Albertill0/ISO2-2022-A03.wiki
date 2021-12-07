@@ -79,7 +79,7 @@ This use-case is used to record the vaccine supply. **[Link to the VP file](http
 07/12/2021. Carlos Pulido Hernández
 
 This iteration is related to the Use case 3. 
-The Use case 3 is to modify a disease from the SESCAM database. The actor responsible (Epidemiologist) for this action will update the information of the disease. 
+The Use case 3 is to modify a disease from the SESCAM database. The actor responsible for this action (Epidemiologist) will update the information of the disease. 
 
 Note: Throughout the project we have realized that is not even worth it to split the use case "maintenance of infectious diseases" in different use cases (add, modify, delete and list) as they are just really similar and it's simpler to add a new method to the class diagram instead of doing again whole class diagram but modifying one method. At least, we have consider the fact of first doing the add use case, and once it was implemented we started iterating with the use cases of modify, delete and list.
 
