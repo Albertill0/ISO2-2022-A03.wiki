@@ -58,10 +58,10 @@ This iteration is related to the Use case 9.
 The Use case 9 is to modify the state of a patient. As it is not specified which actor will modify the state, we have decided to call that actor as "doctor".
 
 A doctor can modify the state of a patient taking into account the different states:
-- Sick: if he/she is currently or was infected with any of the diseases listed in the database. It should be possible to distinguish whether he/she does not need confinement, or whether he/she needs hospital care at different levels (e.g. non-isolation, isolation).
-- Healthy: if not infected with any of the pathogens identified in the database.
-- Healthy, but in quarantine: if healthy, but has been in contact with one of the infectious disease patients.
-- Sick in quarantine: if infected by any of the diseases listed in the databases, he/she needs quarantine and for how long.
+- SICK: if he/she is currently or was infected with any of the diseases listed in the database. It should be possible to distinguish whether he/she does not need confinement, or whether he/she needs hospital care at different levels (e.g. non-isolation, isolation).
+- HEALTHY: if not infected with any of the pathogens identified in the database.
+- HEALTHY IN QUARANTINE: if healthy, but has been in contact with one of the infectious disease patients.
+- SICK IN QUARANTINE: if infected by any of the diseases listed in the databases, he/she needs quarantine and for how long.
 
 So, there are 4 possible states that are clearly different. In order to represent the state of patient, we have decided to use a STRING with the different possibilities (SICK, HEALTHY, HEALTHY IN QUARANTINE, SICK IN QUARANTINE). For the confinement a BOOLEAN variable will be used to check if it is needed or not and finally there will be two possibilities for the hospital care (non-isolation, isonlation).
 
