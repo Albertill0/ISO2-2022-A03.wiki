@@ -41,6 +41,17 @@ This iteration is related to Use-Case 2.
 This use-case adds a new disease to the database if does not exist yes.
 If you click **[VP Diagrams Iteration 2](https://drive.google.com/file/d/1Mgaw5enopEoqQokkqcZ1DxZ-26uAq7Av/view?usp=sharing)** you can see the different diagrams related to this iteration's use-case. Click **[Implementation of Use-case 2](https://drive.google.com/drive/folders/1GMPlwu2J5sTUfAUZresSpGJqNfUY3_BP?usp=sharing)** to see the implementation of the Use-case.
 
+## Iteration 3
+
+26/11/2021. Alejandro Gálvez Ruiz.
+
+Iteration for Use-Case 6.
+This use-case is used by Campaign Supervisors to insert new campaigns in a database so an inventory and catalogue is mantained.  **[Link to the VP file here](https://drive.google.com/file/d/1JRknYXWZKjiJVpK0BreyyBpUudwsTuvE/view?usp=sharing)**
+
+Note: There are some things that are not clarified by the statement as who is the actor that will add these campaigns, so I guessed it's just a campaign supervisor. 
+Another thing was the information concerning the campaign, where I decided to choose: ID, name, cost, inital date, final date and efectiveness(measured as a float so it will be a percentage).
+
+
 ## Iteration 4
 
 This iteration is related to the Use case 9. 
@@ -52,17 +63,9 @@ A doctor can modify the state of a patient taking into account the different sta
 - Healthy, but in quarantine: if healthy, but has been in contact with one of the infectious disease patients.
 - Sick in quarantine: if infected by any of the diseases listed in the databases, he/she needs quarantine and for how long.
 
+So, there are 4 possible states that are clearly different. In order to represent the state of patient, we have decided to use a boolean attribute
+
 **[VP Diagrams Iteration 4](https://drive.google.com/file/d/1iEBmVyxJfRT9L2YFou_uJg3PfoEWJWjl/view?usp=sharing)**
-
-## Iteration 3
-
-26/11/2021. Alejandro Gálvez Ruiz.
-
-Iteration for Use-Case 6.
-This use-case is used by Campaign Supervisors to insert new campaigns in a database so an inventory and catalogue is mantained.  **[Link to the VP file here](https://drive.google.com/file/d/1JRknYXWZKjiJVpK0BreyyBpUudwsTuvE/view?usp=sharing)**
-
-Note: There are some things that are not clarified by the statement as who is the actor that will add these campaigns, so I guessed it's just a campaign supervisor. 
-Another thing was the information concerning the campaign, where I decided to choose: ID, name, cost, inital date, final date and efectiveness(measured as a float so it will be a percentage).
 
 ## Iteration 5
 
