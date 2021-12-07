@@ -63,7 +63,7 @@ A doctor can modify the state of a patient taking into account the different sta
 - HEALTHY IN QUARANTINE: if healthy, but has been in contact with one of the infectious disease patients.
 - SICK IN QUARANTINE: if infected by any of the diseases listed in the databases, he/she needs quarantine and for how long.
 
-So, there are 4 possible states that are clearly different. In order to represent the state of patient, we have decided to use a STRING with the different possibilities (SICK, HEALTHY, HEALTHY IN QUARANTINE, SICK IN QUARANTINE). For the confinement a BOOLEAN variable will be used to check if it is needed or not and finally there will be two possibilities for the hospital care (non-isolation, isonlation).
+So, there are 4 possible states that are clearly different. In order to represent the state of patient, we have decided to use a string with the different possibilities (SICK, HEALTHY, HEALTHY IN QUARANTINE, SICK IN QUARANTINE). For the confinement a boolean variable will be used to check if it is needed or not and finally there will be two possibilities for the hospital care (non-isolation, isonlation), so we will just use a string variable.
 
 **[VP Diagrams Iteration 4](https://drive.google.com/file/d/1iEBmVyxJfRT9L2YFou_uJg3PfoEWJWjl/view?usp=sharing)**
 
