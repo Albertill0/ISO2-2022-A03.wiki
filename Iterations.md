@@ -54,6 +54,8 @@ Another thing was the information concerning the campaign, where I decided to ch
 
 ## Iteration 4
 
+26/11/2021. Carlos Pulido Hernández
+
 This iteration is related to the Use case 9. 
 The Use case 9 is to modify the state of a patient. As it is not specified which actor will modify the state, we have decided to call that actor as "doctor".
 
@@ -71,6 +73,18 @@ So, there are 4 possible states that are clearly different. In order to represen
 
 Iteration for Use-Case 11. 
 This use-case is used to record the vaccine supply. **[Link to the VP file](https://drive.google.com/file/d/1l_1aC-ipeD6t_7fkQxY8n1Tj0zTUm_0W/view?usp=sharing)**
+
+## Iteration 7
+
+07/12/2021. Carlos Pulido Hernández
+
+This iteration is related to the Use case 3. 
+The Use case 3 is to modify a disease from the SESCAM database. The actor responsible (Epidemiologist) for this action will update the information of the disease. 
+
+Note: Throughout the project we have realized that is not even worth it to split the use case "maintenance of infectious diseases" in different use cases (add, modify, delete and list) as they are just really similar and it's simpler to add a new method to the class diagram instead of doing again whole class diagram but modifying one method. At least, we have consider the fact of first doing the add use case, and once it was implemented we started iterating with the use cases of modify, delete and list.
+
+**[VP Diagrams Iteration 4](https://drive.google.com/file/d/1CN9fdo9jasdf6omUgvxKjk8TEB1dnd8I/view?usp=sharing)**
+
 
 ## Iteration 8
 
