@@ -37,8 +37,6 @@ This iteration is related to Use-Case 1, where user logs into de system. Clickin
 
 ## Iteration 2 
 
-23/11/2021.
-
 This iteration is related to Use-Case 2.
 This use-case adds a new disease to the database if does not exist yes.
 If you click **[VP Diagrams Iteration 2](https://drive.google.com/file/d/1Mgaw5enopEoqQokkqcZ1DxZ-26uAq7Av/view?usp=sharing)** you can see the different diagrams related to this iteration's use-case. Click **[Implementation of Use-case 2](https://drive.google.com/drive/folders/1GMPlwu2J5sTUfAUZresSpGJqNfUY3_BP?usp=sharing)** to see the implementation of the Use-case.
@@ -46,9 +44,13 @@ If you click **[VP Diagrams Iteration 2](https://drive.google.com/file/d/1Mgaw5e
 ## Iteration 4
 
 This iteration is related to the Use case 9. 
-The Use case 9 is to modify the state of a patient. The actor that modifies the state of a patient is the doctor.
+The Use case 9 is to modify the state of a patient. As it is not specified which actor will modify the state, we have decided to call that actor as "doctor".
 
-Several diagrams related to the Requirements phase were done. In these diagrams, we identify the requirements and build the principal and alternative scenarios.
+A doctor can modify the state of a patient taking into account the different states:
+- Sick: if he/she is currently or was infected with any of the diseases listed in the database. It should be possible to distinguish whether he/she does not need confinement, or whether he/she needs hospital care at different levels (e.g. non-isolation, isolation).
+- Healthy: if not infected with any of the pathogens identified in the database.
+- Healthy, but in quarantine: if healthy, but has been in contact with one of the infectious disease patients.
+- Sick in quarantine: if infected by any of the diseases listed in the databases, he/she needs quarantine and for how long.
 
 **[VP Diagrams Iteration 4](https://drive.google.com/file/d/1iEBmVyxJfRT9L2YFou_uJg3PfoEWJWjl/view?usp=sharing)**
 
