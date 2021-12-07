@@ -81,7 +81,7 @@ This use-case is used to record the vaccine supply. **[Link to the VP file](http
 This iteration is related to the Use case 3. 
 The Use case 3 is to modify a disease from the SESCAM database. The actor responsible for this action (Epidemiologist) will update the information of the disease. 
 
-Note: Throughout the project we have realized that is not even worth it to split the use case "maintenance of infectious diseases" in different use cases (add, modify, delete and list) as they are just really similar and it's simpler to add a new method to the class diagram instead of doing again whole class diagram but modifying one method. At least, we have consider the fact of first doing the add use case, and once it was implemented we started iterating with the use cases of modify, delete and list.
+Note: Throughout the project we have realized that is not even worth it to split the use case "maintenance of infectious diseases" in different use cases (add, modify, delete and list) as they are just really similar and it's simpler to add a new method to the class diagram instead of doing again whole class diagram but modifying one method. At least, we have consider the fact of doing first the add use case, and once it was implemented we started iterating with the use cases of modify, delete and list so we can reuse this diagram and perform small changes on it for obtaining the new diagrams.
 
 **[VP Diagrams Iteration 4](https://drive.google.com/file/d/1CN9fdo9jasdf6omUgvxKjk8TEB1dnd8I/view?usp=sharing)**
 
