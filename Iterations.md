@@ -43,6 +43,40 @@ So, adding this to the cost of doing this iteration(1000€) plus the cost of th
 
 ![](https://serving.photos.photobox.com/598141090645837f3b08e1f013e583ddf245d2f13d3fc5bacc54b383a88759617529c9c6.jpg)
 
+Considerations regarding requirements capture: 
+* We arranged some conclusions about the list of patients. It should be imported from and external agent, so we decided to delete to use cases: add a patient and delete a patient (Those requirements don't depend on us)
+* At first we created two use-cases that were 'Add a vaccine' and 'Delete a vaccine', but after having another reading we realized that we only have one use-case related to adding a 'record vaccine supply'. That is because we are going to manage the supplies of vaccines, we are not going to add a new vaccine or delete an existing one as this is not part of what we are required to do.
+* Same happened here with Modify a campaign, we are not required to do that so we deleted that FR.
+
+### PRIORITIES TABLE
+
+![](https://serving.photos.photobox.com/197437505bf012c7c8b2969d32b484850e3fbde3f439b65b1ce6280a6b67d74a9616d8ec.jpg)
+
+#### Assignation Of Priorities
+
+In order to establish each priority we concluded that the criteria applied is the next one:
+
+* First of all we identify clearly some different parts:
+        1.	Authentication(FR1)
+        2.	Managing diseases(FR2, FR3, FR4, FR5)
+        3.	Managing campaigns(FR6, FR7, FR8)
+        4.	Managing states of persons(FR9, FR10)
+        5.	Managing vaccine supply(FR11)
+        6.	Managing statistics(FR12)
+
+* Secondly, we identify different types of use-cases:
+        ○	Those related to the addition of something to the system, like adding a disease(FR2), a campaign(FR3) or the state of a person(FR9) will have more priority than others
+        ○	The next one are use-cases related to modify something like FR3.
+        ○	Last but not least, the possibility of deleting or consulting something, has the same priority.
+
+* Finally, we all agreed that:
+        ○	Obviously accessing the system(FR1) is the main requirement that must be implemented.
+        ○	FR3, FR4 and FR5 depends on FR2
+        ○	FR7 and FR8 depends on FR6
+        ○	Alerting a contact (FR10) depends on Modifying the state of a person(FR9), so it will have a lower priority as we need to implement the former.
+        ○	Consult the statistics (FR12) is the use case with the lowest priority.
+
+
 
 **[Requirements, Priority Table and Use Cases](https://docs.google.com/document/d/1az3wbYe2s_u2WNwbb8xgWN6lUR077NuhPQPXVptcx-M/edit)**
 
