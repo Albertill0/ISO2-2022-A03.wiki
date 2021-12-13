@@ -36,6 +36,7 @@ This iteration is related to Use-Case 1, where user logs into de system. Clickin
 
 
 ## Iteration 2 
+24/11/2021- Alberto Quintana Algaba
 
 This iteration is related to Use-Case 2.
 This use-case adds a new disease to the database if does not exist yes.
@@ -122,7 +123,7 @@ This use-case is used to alert the relatives of a patient, uses the sescam datab
 
 ## Iteration 11
 
-29/11/2021
+29/11/2021- Alberto Quintana Algaba
 
 This iteration reflects the RADIT process of Use-case 5
 This use-case aims to list, if possible, all existing diseases from the database. By clicking **[here](https://drive.google.com/file/d/12EIREKqRtwUyRF-e98M0o9_NYY7Sj9ZY/view?usp=sharing)** you can access to the Visual Paradigm Diagrams.
