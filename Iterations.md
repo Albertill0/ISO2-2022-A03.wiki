@@ -26,6 +26,25 @@ After identifying the requirements and doing the table with the priorities we ge
 The cost of doing the use cases will be up to 14.075 euros(25*563).
 So, adding this to the cost of doing this iteration(1000€) plus the cost of the last iteration(2000€), we get the cost of the whole project is 17,075€.
 
+### Requirements
+
+* FR1. Authentication
+* FR2. Add a disease to SESCAM database
+* FR3. Modify a disease of the SESCAM database
+* FR4. Delete a disease to SESCAM database
+* FR5. List the diseases of the SESCAM database
+* FR6. Add a campaign
+* FR7. Delete a campaign
+* FR8. List the catalog of campaign
+* FR9. Modify the state of a person
+* FR10. Alert relatives of a contact
+* FR11. Record vaccine supply
+* FR12. Consult statistics about diseases, patients, vaccination campaign and vaccine
+
+![Requirements Diagram](https://drive.google.com/file/d/1divO73wrra4cxI4haPMQMJiBhqOHVP1A/view?usp=sharing)
+
+
+
 **[Requirements, Priority Table and Use Cases](https://docs.google.com/document/d/1az3wbYe2s_u2WNwbb8xgWN6lUR077NuhPQPXVptcx-M/edit)**
 
 ## Iteration 1
