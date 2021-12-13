@@ -41,7 +41,7 @@ So, adding this to the cost of doing this iteration(1000€) plus the cost of th
 * FR11. Record vaccine supply
 * FR12. Consult statistics about diseases, patients, vaccination campaign and vaccine
 
-![](https://ibb.co/zRhxGkg)
+![](https://serving.photos.photobox.com/598141090645837f3b08e1f013e583ddf245d2f13d3fc5bacc54b383a88759617529c9c6.jpg)
 
 
 **[Requirements, Priority Table and Use Cases](https://docs.google.com/document/d/1az3wbYe2s_u2WNwbb8xgWN6lUR077NuhPQPXVptcx-M/edit)**
