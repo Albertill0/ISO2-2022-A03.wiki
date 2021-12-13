@@ -48,3 +48,9 @@ However, to establish a control about how everybody is going with their work, we
 
 # 06/12/2021
 The whole team has reunited today. We discussed about the different use-cases done by the diferent teams, first decision has been to name the classes equally as we didn't called them the same. We have been discussing about all the use-cases fixing some minor issues
+
+# 13/12/2021 
+
+In today's session  during the presential lesson we have adopted the following chamges:
+* Reviewing and editing the corresponding sections of the Wiki, remodeling all Iteration 0, that was linked in a document. Work done by Alberto Quintana and Andrés Castellanos
+* Reviewing and editing all diagrams of all uses cases. Work done by Carlos Pulido and Alejandro Gálvez.
