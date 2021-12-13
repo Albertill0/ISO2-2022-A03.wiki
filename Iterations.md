@@ -121,6 +121,11 @@ Another disadventage, would be implementation of code. As we import it from Visu
 This is the iteration for Use-Case 8.
 This Use-Case is used by the campaign supervisor to get the list of past campaigns. **[Link to the VP file](https://drive.google.com/file/d/1iSRp7LtL8evmtI9H3DYgBAJtTs95CN4b/view?usp=sharing)**
 
+## Iteration 10
+13/12/2021 - Andrés Castellanos Cantos
+
+This iteration is related to Use-Case 4. This use case consist on delete a disease. **Link to the VP file] (https://drive.google.com/file/d/1CN9fdo9jasdf6omUgvxKjk8TEB1dnd8I/view?usp=sharing)**
+
 ## Iteration 11
 
 29/11/2021- Alberto Quintana Algaba
