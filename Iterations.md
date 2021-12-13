@@ -119,7 +119,7 @@ Another disadventage, would be implementation of code. As we import it from Visu
 ## Iteration 9
 
 This is the iteration for Use-Case 8.
-This Use-Case is used by the campaign supervisor to get the list of past campaigns. **[Link to the VP file](https://drive.google.com/file/d/1iSRp7LtL8evmtI9H3DYgBAJtTs95CN4b/view?usp=sharing)**
+This Use-Case is used by the campaign supervisor to get the list of past campaigns. **[Link to the VP file](https://drive.google.com/file/d/1fMP04gU3jFvVsbcRcH4VxpIuHSv7Dppu/view?usp=sharing)**
 
 ## Iteration 10
 13/12/2021 - Andrés Castellanos Cantos
