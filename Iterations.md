@@ -140,4 +140,4 @@ If you want to access to the implementation code of this iteration you can do it
 
 13/12/2021 - Pablo Valverde Soriano
 
-Iteration dedicated to Use-case 12, where any user can access the Sescam Database to get statistics. Visual Paradigm diagrams are available for anyone willing to check them **[here](https://drive.google.com/file/d/1jjt4YX65gapYKpcgA5FY25iHaT8Av5Vs/view?usp=sharing).
+Iteration dedicated to Use-case 12, where any user can access the Sescam Database to get statistics. Visual Paradigm diagrams are available for anyone willing to check them **[here](https://drive.google.com/file/d/1jjt4YX65gapYKpcgA5FY25iHaT8Av5Vs/view?usp=sharing)**.
