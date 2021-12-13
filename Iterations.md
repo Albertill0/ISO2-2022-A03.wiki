@@ -26,7 +26,7 @@ After identifying the requirements and doing the table with the priorities we ge
 The cost of doing the use cases will be up to 14.075 euros(25*563).
 So, adding this to the cost of doing this iteration(1000€) plus the cost of the last iteration(2000€), we get the cost of the whole project is 17,075€.
 
-### Requirements
+### 1. Requirements
 
 * FR1. Authentication
 * FR2. Add a disease to SESCAM database
@@ -48,35 +48,79 @@ Considerations regarding requirements capture:
 * At first we created two use-cases that were 'Add a vaccine' and 'Delete a vaccine', but after having another reading we realized that we only have one use-case related to adding a 'record vaccine supply'. That is because we are going to manage the supplies of vaccines, we are not going to add a new vaccine or delete an existing one as this is not part of what we are required to do.
 * Same happened here with Modify a campaign, we are not required to do that so we deleted that FR.
 
-### PRIORITIES TABLE
+### 2. PRIORITIES TABLE
 
 ![](https://serving.photos.photobox.com/197437505bf012c7c8b2969d32b484850e3fbde3f439b65b1ce6280a6b67d74a9616d8ec.jpg)
 
-#### Assignation Of Priorities
+#### 2.1. Assignation Of Priorities
 
 In order to establish each priority we concluded that the criteria applied is the next one:
 
-* First of all we identify clearly some different parts:
-        1.	Authentication(FR1)
-        2.	Managing diseases(FR2, FR3, FR4, FR5)
-        3.	Managing campaigns(FR6, FR7, FR8)
-        4.	Managing states of persons(FR9, FR10)
-        5.	Managing vaccine supply(FR11)
-        6.	Managing statistics(FR12)
+##### 2.1.1. Identidication of different parts
+> 1. Authentication(FR1)
+> 2. Managing diseases(FR2, FR3, FR4, 
+> 3. Managing campaigns(FR6, FR7, FR8)
+> 4. Managing states of persons(FR9, FR10)
+> 5. Managing vaccine supply(FR11)
+> 6. Managing statistics(FR12)
 
-* Secondly, we identify different types of use-cases:
-        ○	Those related to the addition of something to the system, like adding a disease(FR2), a campaign(FR3) or the state of a person(FR9) will have more priority than others
-        ○	The next one are use-cases related to modify something like FR3.
-        ○	Last but not least, the possibility of deleting or consulting something, has the same priority.
+##### 2.1.2. Different parts of Uses-Cases
+> * Those related to the addition of something to the system, like adding a disease(FR2), a campaign(FR3) or the state of a person(FR9) will have more priority than others
+> * The next one are use-cases related to modify something like FR3.
+> * Last but not least, the possibility of deleting or consulting something, has the same priority.
 
-* Finally, we all agreed that:
-        ○	Obviously accessing the system(FR1) is the main requirement that must be implemented.
-        ○	FR3, FR4 and FR5 depends on FR2
-        ○	FR7 and FR8 depends on FR6
-        ○	Alerting a contact (FR10) depends on Modifying the state of a person(FR9), so it will have a lower priority as we need to implement the former.
-        ○	Consult the statistics (FR12) is the use case with the lowest priority.
+##### 2.1.3. Final conclusions
+> * Obviously accessing the system(FR1) is the main requirement that must be implemented.
+> * FR3, FR4 and FR5 depends on FR2
+> * FR7 and FR8 depends on FR6
+> * Alerting a contact (FR10) depends on Modifying the state of a person(FR9), so it will have a lower priority as we need to implement the former.
+> * Consult the statistics (FR12) is the use case with the lowest priority.
 
+###### 2.1.3.1. Results
+> * FR1 has the highest priority.
+> * FR2, FR6 and FR9 are on the second-tier because they are independent.
+> * FR3, FR4, FR5, FR7, FR8, FR10 depends on the previous mentioned requirements.
+> * FR12 has the lowest priority because it depends on all of the rest.
 
+###### 2.1.3.2. Relation Use Cases-Iterations
+
+For the development of the iterations (1 iteration is one use case), we will consider their priority and when they should start according to our calendar. If the priority and the start day is the same, then the use case with lower id will be a lower iteration number.
+
+> * UC1: ITERATION 1
+> * UC2: ITERATION 2
+> * UC6: ITERATION 3
+> * UC9: ITERATION 4
+> * UC11: ITERATION 5
+> * UC10: ITERATION 6
+> * UC3: ITERATION 7
+> * UC7: ITERATION 8
+> * UC8: ITERATION 9
+> * UC4: ITERATION 10
+> * UC5: ITERATION 11
+> * UC12: ITERATION 12
+
+#### 2.2. Hours Estimation
+
+Hours are estimated taking into account that:
+> 1. Implementation is usually the most tedious part and the one that takes more hours.
+> 2. Followed by design.
+> 3. Analysis and testing takes more or less the same hours
+> 4. Finally the one about requirements, takes less hours.
+
+However, we know that the first stages(mainly requirements and analysis) are the most important and hardest ones, as any failure here will carry a bad implementation about what the customer demanded, causing economic losses.
+
+So, we have some options to fix this problem: 
+* Spending a bit more time than we estimated on these firsts stages(so maybe a pair of hours would be added to each UC.
+* Working in groups specially here.
+* Both.
+
+So, finally we have decided to spend a bit more time in the requirements stage to reduce the risks of having a failure in that step.
+
+As we stated days ago, every member has the same knowledge so we decided to have the same salary of 25€/h, so the cost of the realization of these CU is 14,075.
+
+### 3. USE CASE DIAGRAM
+
+![](https://serving.photos.photobox.com/74416557e435ced747324372d814bc0066bd42c1b76eea6254a5319126d8d5451e4915bf.jpg)
 
 **[Requirements, Priority Table and Use Cases](https://docs.google.com/document/d/1az3wbYe2s_u2WNwbb8xgWN6lUR077NuhPQPXVptcx-M/edit)**
 
