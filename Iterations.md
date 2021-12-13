@@ -124,7 +124,7 @@ This Use-Case is used by the campaign supervisor to get the list of past campaig
 ## Iteration 10
 13/12/2021 - Andrés Castellanos Cantos
 
-This iteration is related to Use-Case 4. This use case consist on delete a disease. **[Link to the VP file] (https://drive.google.com/file/d/1CN9fdo9jasdf6omUgvxKjk8TEB1dnd8I/view?usp=sharing)**
+This iteration is related to Use-Case 4. This use case consist on delete a disease. **[Link to the VP File](https://drive.google.com/file/d/1CN9fdo9jasdf6omUgvxKjk8TEB1dnd8I/view?usp=sharing)**
 
 ## Iteration 11
 
