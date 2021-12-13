@@ -124,7 +124,9 @@ This Use-Case is used by the campaign supervisor to get the list of past campaig
 ## Iteration 10
 13/12/2021 - Andrés Castellanos Cantos
 
-This iteration is related to Use-Case 4. This use case consist on delete a disease. **[Link to the VP File](https://drive.google.com/file/d/1CN9fdo9jasdf6omUgvxKjk8TEB1dnd8I/view?usp=sharing)**
+This iteration is related to Use-Case 4. This use case consist on delete a disease. This Use Case is similar to the use case 3 and 5, so during meeting of monday 6th of December, I realised of several mistakes and we agreed of establishing a pattern to follow, for example un the Class Diagram Design, in the uses cases mentioned we established that the common classes would be the interface in the presentation package, in the domain package the commons are 'Disease' and 'DiseaseDAO', and in persistence would be Agent.
+
+If you want to see the Visual Paradigm diagram, click on the following option. **[Link to the VP File](https://drive.google.com/file/d/1CN9fdo9jasdf6omUgvxKjk8TEB1dnd8I/view?usp=sharing)**
 
 ## Iteration 11
 
