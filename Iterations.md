@@ -75,6 +75,13 @@ So, there are 4 possible states that are clearly different. In order to represen
 Iteration for Use-Case 11. 
 This use-case is used to record the vaccine supply. **[Link to the VP file](https://drive.google.com/file/d/1l_1aC-ipeD6t_7fkQxY8n1Tj0zTUm_0W/view?usp=sharing)**
 
+## Iteration 6
+
+25/11/2021.
+
+Iteration for Use-Case 10.
+This use-case is used to alert the relatives of a patient, uses the sescam database to get the relatives and needs authorization for use, click **[here](https://drive.google.com/file/d/1pvQ0m1HqrbMjBz31XHlHE-LkOJSUblZ_/view?usp=sharing)** to see the VP diagrams.
+
 ## Iteration 7
 
 07/12/2021. Carlos Pulido Hernández
@@ -113,13 +120,6 @@ Another disadventage, would be implementation of code. As we import it from Visu
 
 This is the iteration for Use-Case 8.
 This Use-Case is used by the campaign supervisor to get the list of past campaigns. **[Link to the VP file](https://drive.google.com/file/d/1iSRp7LtL8evmtI9H3DYgBAJtTs95CN4b/view?usp=sharing)**
-
-## Iteration 10
-
-25/11/2021.
-
-Iteration for Use-Case 10.
-This use-case is used to alert the relatives of a patient, uses the sescam database to get the relatives and needs authorization for use, click **[here](https://drive.google.com/file/d/1pvQ0m1HqrbMjBz31XHlHE-LkOJSUblZ_/view?usp=sharing)** to see the VP diagrams.
 
 ## Iteration 11
 
