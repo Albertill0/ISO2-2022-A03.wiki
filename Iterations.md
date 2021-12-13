@@ -122,7 +122,22 @@ As we stated days ago, every member has the same knowledge so we decided to have
 
 ![](https://serving.photos.photobox.com/74416557e435ced747324372d814bc0066bd42c1b76eea6254a5319126d8d5451e4915bf.jpg)
 
-**[Requirements, Priority Table and Use Cases](https://docs.google.com/document/d/1az3wbYe2s_u2WNwbb8xgWN6lUR077NuhPQPXVptcx-M/edit)**
+### 4. VERSIONING MANAGEMENT
+
+The final versioning of the project will be scheduled as the following:
+
+> 1.0.0 FR1
+> 2.0.0 FR2
+> 2.1.0 FR3
+> 2.2.0 FR4
+> 2.3.0 FR5
+> 3.0.0 FR6
+> 3.1.0 FR7
+> 3.2.0 FR8
+> 4.0.0 FR9
+> 4.1.0 FR10
+> 5.0.0 FR11
+> 6.0.0 FR12
 
 ## Iteration 1
 
