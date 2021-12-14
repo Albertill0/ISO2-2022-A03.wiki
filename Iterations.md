@@ -118,6 +118,14 @@ So, finally we have decided to spend a bit more time in the requirements stage t
 
 As we stated days ago, every member has the same knowledge so we decided to have the same salary of 25€/h, so the cost of the realization of these CU is 14,075.
 
+## Calendar
+
+We have made a calendar so we can **keep track** of the different modules of the project. In order to create it, we have consider the **hours for each phase** of the **RADIT** cycle. We had **overlapped** different Iterations that can be done in **parallel** and we have assigned them to different workers. Each of the members of the project will work in a **complete Iteration**. The proyect begins to develop **22 of November** and will finish on  the **13 of November**, so we have 1 extra week for the **Transition phase**.
+
+![](https://drive.google.com/uc?export=view&id=1znRPkfbonzMy9I-4pij3u7Qax6KRixHy)
+![](https://drive.google.com/uc?export=view&id=1yNpk6tmdlqVWLpqBIx4qpGfm67gKJLTS)
+![](https://drive.google.com/uc?export=view&id=1vHus671xvb_J_VbENyCsL2UGiA-yT66V)
+
 ### 3. USE CASE DIAGRAM
 
 ![](https://serving.photos.photobox.com/74416557e435ced747324372d814bc0066bd42c1b76eea6254a5319126d8d5451e4915bf.jpg)
