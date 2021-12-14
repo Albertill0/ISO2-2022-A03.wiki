@@ -146,11 +146,9 @@ We have also **established which Iterations** will be **carried on** by the diff
 |   Pablo Valverde Soriano  | Iteration6 and Iteration12 | UseCase10 and UseCase12 |
 |   Daniel López Martínez   |  Iteration5 and Iteration9 |  UseCase11 and UseCase8 |
 
-#### RADIT discipline - color map
+#### RADIT discipline - color map and Calendar
 
 ![](https://drive.google.com/uc?export=view&id=1znRPkfbonzMy9I-4pij3u7Qax6KRixHy)
-
-#### Calendar Images
 
 ![](https://drive.google.com/uc?export=view&id=1yNpk6tmdlqVWLpqBIx4qpGfm67gKJLTS)
 ![](https://drive.google.com/uc?export=view&id=1vHus671xvb_J_VbENyCsL2UGiA-yT66V)
