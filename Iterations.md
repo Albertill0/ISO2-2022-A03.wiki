@@ -122,14 +122,14 @@ As we stated days ago, every member has the same knowledge so we decided to have
 
 We have made a calendar so we can **keep track** of the different modules of the project. In order to create it, we have consider the **hours for each phase** of the **RADIT** cycle. We had **overlapped** different Iterations that can be done in **parallel** and we have assigned them to different workers. Each of the members of the project will work in a **complete Iteration**. The proyect begins to develop on **22 of November** and will finish on  the **13 of November**, so we have 1 extra week for the **Transition phase**.
 
-|         **WORKER**        |        **ITERATIONS**       |      **USE CASES**      |
-|:-------------------------:|:---------------------------:|:-----------------------:|
-|  Carlos Pulido Hernández  |  Iteration4 and Iteration7  |  UseCase9 and UseCase3  |
-|   Alejandro Gálvez Ruiz   |  Iteration 3 and Iteration8 |  UseCase6 and UseCase7  |
-| Andrés Castellanos Cantos | Iteration 1 and Iteration10 |  UseCase1 and UseCase4  |
-|  Alberto Quintana Algaba  | Iteration 2 and Iteration11 |  UseCase2 and UseCase5  |
-|   Pablo Valverde Soriano  | Iteration 6 and Iteration12 | UseCase10 and UseCase12 |
-|   Daniel López Martínez   |  Iteration5 and Iteration9  |  UseCase11 and UseCase8 |
+|         **WORKER**        |       **ITERATIONS**       |      **USE CASES**      |
+|:-------------------------:|:--------------------------:|:-----------------------:|
+|  Carlos Pulido Hernández  |  Iteration4 and Iteration7 |  UseCase9 and UseCase3  |
+|   Alejandro Gálvez Ruiz   |  Iteration3 and Iteration8 |  UseCase6 and UseCase7  |
+| Andrés Castellanos Cantos | Iteration1 and Iteration10 |  UseCase1 and UseCase4  |
+|  Alberto Quintana Algaba  | Iteration2 and Iteration11 |  UseCase2 and UseCase5  |
+|   Pablo Valverde Soriano  | Iteration6 and Iteration12 | UseCase10 and UseCase12 |
+|   Daniel López Martínez   |  Iteration5 and Iteration9 |  UseCase11 and UseCase8 |
 
 ![](https://drive.google.com/uc?export=view&id=1znRPkfbonzMy9I-4pij3u7Qax6KRixHy)
 ![](https://drive.google.com/uc?export=view&id=1yNpk6tmdlqVWLpqBIx4qpGfm67gKJLTS)
