@@ -99,10 +99,11 @@ For the development of the iterations (1 iteration is one use case), we will con
 > * UC5: ITERATION 11
 > * UC12: ITERATION 12
 
+As we stated days ago, every member has the same knowledge so we decided to have the same salary of 25€/h, so the cost of the realization of these CU is 14,075.
+
 ### Calendar
 
 We have made a calendar so we can **keep track** of the different modules of the project. In order to create it, we have consider the **hours for each phase** of the **RADIT** cycle. We had **overlapped** different Iterations that can be done in **parallel** and we have assigned them to different workers. Each of the members of the project will work in a **complete Iteration**. The proyect begins to develop on **22 of November** and will finish on  the **13 of November**, so we have 1 extra week for the **Transition phase**.
-
 
 ### Hours Estimation
 
@@ -119,8 +120,6 @@ So, we have some options to fix this problem:
 > 3. Both
 
 Finally, we have **made the decision** of **spending a bit more time** in the requirements stage to **reduce the risks** of having a failure in that step.
-
-As we stated days ago, every member has the same knowledge so we decided to have the same salary of 25€/h, so the cost of the realization of these CU is 14,075.
 
 
 |         **WORKER**        |       **ITERATIONS**       |      **USE CASES**      |
