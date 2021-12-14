@@ -99,7 +99,7 @@ In order to establish each priority we concluded that the criteria applied is th
 > * Alerting a contact (UC10) **depends on** Modifying the state of a person (UC9), so it will have a **lower priority** as we need to implement the former one.
 > * **Consult the statistics** (UC12) is the use case with the **lowest priority** as it will depend on the others.
 
-#### Priorities Table
+##### Priorities Table
 
 
 | Requirement |   UC  | Priority | Reqs | Analysis | Design | Implementation | Testing | Hours x UC |
