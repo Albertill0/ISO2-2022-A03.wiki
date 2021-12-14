@@ -106,7 +106,7 @@ In order to establish each priority we concluded that the criteria applied is th
 ##### How do we establish priorities?
 > * Those related to the addition of something to the system, like **adding a disease** (UC2), **adding a campaign** (UC3) or the **state of a person** (UC9) will have more priority than others.
 > * The next one are use-cases related to modify something like UC3.
-> * Last but not least, the possibility of deleting or consulting something, has the same priority.
+> * **Last but not least**, the possibility of deleting or consulting something, has the same priority.
 
 ##### Conclusions
 > * Obviously accessing the system (UC1) is the main requirement that must be implemented and will have the highest priority.
@@ -146,7 +146,12 @@ We have also **established which Iterations** will be **carried on** by the diff
 |   Pablo Valverde Soriano  | Iteration6 and Iteration12 | UseCase10 and UseCase12 |
 |   Daniel López Martínez   |  Iteration5 and Iteration9 |  UseCase11 and UseCase8 |
 
+#### RADIT discipline - color map
+
 ![](https://drive.google.com/uc?export=view&id=1znRPkfbonzMy9I-4pij3u7Qax6KRixHy)
+
+#### Calendar Images
+
 ![](https://drive.google.com/uc?export=view&id=1yNpk6tmdlqVWLpqBIx4qpGfm67gKJLTS)
 ![](https://drive.google.com/uc?export=view&id=1vHus671xvb_J_VbENyCsL2UGiA-yT66V)
 
