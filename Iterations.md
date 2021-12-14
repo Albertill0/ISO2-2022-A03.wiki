@@ -52,23 +52,6 @@ Considerations regarding requirements capture:
 
 ![](https://serving.photos.photobox.com/197437505bf012c7c8b2969d32b484850e3fbde3f439b65b1ce6280a6b67d74a9616d8ec.jpg)
 
-###### 2.1.3.2. Relation Use Cases-Iterations
-
-For the development of the iterations (1 iteration is one use case), we will consider their priority and when they should start according to our calendar. If the priority and the start day is the same, then the use case with lower id will be a lower iteration number.
-
-> * UC1: ITERATION 1
-> * UC2: ITERATION 2
-> * UC6: ITERATION 3
-> * UC9: ITERATION 4
-> * UC11: ITERATION 5
-> * UC10: ITERATION 6
-> * UC3: ITERATION 7
-> * UC7: ITERATION 8
-> * UC8: ITERATION 9
-> * UC4: ITERATION 10
-> * UC5: ITERATION 11
-> * UC12: ITERATION 12
-
 As we stated days ago, every member has the same knowledge so we decided to have the same salary of 25€/h, so the cost of the realization of these CU is 14,075.
 
 ### Calendar
@@ -132,6 +115,23 @@ In order to establish each priority we concluded that the criteria applied is th
 |     FR11    | UC.11 |     2    |   5  |     6    |   14   |       18       |    5    |     48     |
 |     FR12    | UC.12 |     5    |   6  |     7    |   14   |       16       |    4    |     47     |
 |             |       |          |      |          |        |                |         |     587    |
+
+###### Relation Use Cases-Iterations
+
+For the development of the iterations (1 iteration is one use case), we will consider their priority and when they should start according to our calendar. If the priority and the start day is the same, then the use case with lower id will be a lower iteration number.
+
+> * UC1: ITERATION 1
+> * UC2: ITERATION 2
+> * UC6: ITERATION 3
+> * UC9: ITERATION 4
+> * UC11: ITERATION 5
+> * UC10: ITERATION 6
+> * UC3: ITERATION 7
+> * UC7: ITERATION 8
+> * UC8: ITERATION 9
+> * UC4: ITERATION 10
+> * UC5: ITERATION 11
+> * UC12: ITERATION 12
 
 #### Work Distribution.
 
