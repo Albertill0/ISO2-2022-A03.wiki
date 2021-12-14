@@ -117,6 +117,24 @@ In order to establish each priority we concluded that the criteria applied is th
 > * **Consult the statistics** (UC12) is the use case with the **lowest priority** as it will depend on the others.
 
 
+| Requirement |   UC  | Priority | Reqs | Analysis | Design | Implementation | Testing | Hours x UC |
+|:-----------:|:-----:|:--------:|:----:|:--------:|:------:|:--------------:|:-------:|:----------:|
+|     FR1     |  UC.1 |     1    |   5  |     6    |   16   |       25       |    6    |     58     |
+|     FR2     |  UC.2 |     2    |   6  |     8    |   19   |       22       |    7    |     62     |
+|     FR3     |  UC.3 |     3    |   5  |     6    |   14   |       22       |    4    |     51     |
+|     FR4     |  UC.4 |     4    |   4  |     5    |   12   |       19       |    5    |     45     |
+|     FR5     |  UC.5 |     4    |   4  |     5    |   12   |       20       |    4    |     45     |
+|     FR6     |  UC.6 |     2    |   5  |     6    |   13   |       18       |    5    |     47     |
+|     FR7     |  UC.7 |     4    |   4  |     5    |   12   |       17       |    4    |     42     |
+|     FR8     |  UC.8 |     4    |   4  |     5    |   13   |       16       |    4    |     42     |
+|     FR9     |  UC.9 |     2    |   5  |     6    |   14   |       15       |    5    |     45     |
+|     FR10    | UC.10 |     3    |   6  |     7    |   15   |       20       |    7    |     55     |
+|     FR11    | UC.11 |     2    |   5  |     6    |   14   |       18       |    5    |     48     |
+|     FR12    | UC.12 |     5    |   6  |     7    |   14   |       16       |    4    |     47     |
+|             |       |          |      |          |        |                |         |     587    |
+
+We have also establish which Iterations will be carried on by the different members of the team.
+
 |         **WORKER**        |       **ITERATIONS**       |      **USE CASES**      |
 |:-------------------------:|:--------------------------:|:-----------------------:|
 |  Carlos Pulido Hernández  |  Iteration4 and Iteration7 |  UseCase9 and UseCase3  |
