@@ -116,6 +116,13 @@ In order to establish each priority we concluded that the criteria applied is th
 |     FR12    | UC.12 |     5    |   6  |     7    |   14   |       16       |    4    |     47     |
 |             |       |          |      |          |        |                |         |     587    |
 
+#### RADIT discipline - color map and Calendar
+
+![](https://drive.google.com/uc?export=view&id=1znRPkfbonzMy9I-4pij3u7Qax6KRixHy)
+
+![](https://drive.google.com/uc?export=view&id=1yNpk6tmdlqVWLpqBIx4qpGfm67gKJLTS)
+![](https://drive.google.com/uc?export=view&id=1vHus671xvb_J_VbENyCsL2UGiA-yT66V)
+
 ##### Relation Use Cases-Iterations
 
 For the development of the iterations (1 iteration is one use case), we will consider their priority and when they should start according to our calendar. If the priority and the start day is the same, then the use case with lower id will be a lower iteration number.
@@ -146,12 +153,6 @@ We have also **established which Iterations** will be **carried on** by the diff
 |   Pablo Valverde Soriano  | Iteration6 and Iteration12 | UseCase10 and UseCase12 |
 |   Daniel López Martínez   |  Iteration5 and Iteration9 |  UseCase11 and UseCase8 |
 
-#### RADIT discipline - color map and Calendar
-
-![](https://drive.google.com/uc?export=view&id=1znRPkfbonzMy9I-4pij3u7Qax6KRixHy)
-
-![](https://drive.google.com/uc?export=view&id=1yNpk6tmdlqVWLpqBIx4qpGfm67gKJLTS)
-![](https://drive.google.com/uc?export=view&id=1vHus671xvb_J_VbENyCsL2UGiA-yT66V)
 
 ### 3. USE CASE DIAGRAM
 
