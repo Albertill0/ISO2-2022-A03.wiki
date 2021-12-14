@@ -52,36 +52,6 @@ Considerations regarding requirements capture:
 
 ![](https://serving.photos.photobox.com/197437505bf012c7c8b2969d32b484850e3fbde3f439b65b1ce6280a6b67d74a9616d8ec.jpg)
 
-#### 2.1. Assignation Of Priorities
-
-In order to establish each priority we concluded that the criteria applied is the next one:
-
-##### 2.1.1. Identidication of different parts
-> 1. Authentication(FR1)
-> 2. Managing diseases(FR2, FR3, FR4, 
-> 3. Managing campaigns(FR6, FR7, FR8)
-> 4. Managing states of persons(FR9, FR10)
-> 5. Managing vaccine supply(FR11)
-> 6. Managing statistics(FR12)
-
-##### 2.1.2. Different parts of Uses-Cases
-> * Those related to the addition of something to the system, like adding a disease(FR2), a campaign(FR3) or the state of a person(FR9) will have more priority than others
-> * The next one are use-cases related to modify something like FR3.
-> * Last but not least, the possibility of deleting or consulting something, has the same priority.
-
-##### 2.1.3. Final conclusions
-> * Obviously accessing the system(FR1) is the main requirement that must be implemented.
-> * FR3, FR4 and FR5 depends on FR2
-> * FR7 and FR8 depends on FR6
-> * Alerting a contact (FR10) depends on Modifying the state of a person(FR9), so it will have a lower priority as we need to implement the former.
-> * Consult the statistics (FR12) is the use case with the lowest priority.
-
-###### 2.1.3.1. Results
-> * FR1 has the highest priority.
-> * FR2, FR6 and FR9 are on the second-tier because they are independent.
-> * FR3, FR4, FR5, FR7, FR8, FR10 depends on the previous mentioned requirements.
-> * FR12 has the lowest priority because it depends on all of the rest.
-
 ###### 2.1.3.2. Relation Use Cases-Iterations
 
 For the development of the iterations (1 iteration is one use case), we will consider their priority and when they should start according to our calendar. If the priority and the start day is the same, then the use case with lower id will be a lower iteration number.
@@ -105,7 +75,7 @@ As we stated days ago, every member has the same knowledge so we decided to have
 
 We have made a calendar so we can **keep track** of the different modules of the project. In order to create it, we have consider the **hours for each phase** of the **RADIT** cycle. We had **overlapped** different Iterations that can be done in **parallel** and we have assigned them to different workers. Each of the members of the project will work in a **complete Iteration**. The proyect begins to develop on **22 of November** and will finish on  the **13 of November**, so we have 1 extra week for the **Transition phase**.
 
-### Hours Estimation
+#### Hours Estimation
 
 Hours are estimated taking into account that:
 > 1. **Implementation** is usually the most tedious part and the one that takes more hours followed by the **design**.
@@ -120,6 +90,31 @@ So, we have some options to fix this problem:
 > 3. Both
 
 Finally, we have **made the decision** of **spending a bit more time** in the requirements stage to **reduce the risks** of having a failure in that step.
+
+#### Assignation Of Priorities
+
+In order to establish each priority we concluded that the criteria applied is the next one:
+
+##### Identidication of different **Functional Requirements** (FR)
+> 1. Authentication (FR1)
+> 2. _Managing diseases_ (FR2, FR3, FR4, FR5) 
+> 3. _Managing campaigns_ (FR6, FR7, FR8)
+> 4. _Managing states of persons_ (FR9, FR10)
+> 5. _Managing vaccine supply_ (FR11)
+> 6. _Managing statistics_ (FR12)
+
+##### How do we establish priorities?
+> * Those related to the addition of something to the system, like **adding a disease** (FR2), **adding a campaign** (FR3) or the **state of a person** (FR9) will have more priority than others.
+> * The next one are use-cases related to modify something like FR3.
+> * Last but not least, the possibility of deleting or consulting something, has the same priority.
+
+##### Conclusions
+> * Obviously accessing the system (FR1) is the main requirement that must be implemented and will have the highest priority.
+> * FR2, FR6 and FR9 are on the second-tier because they are independent.
+> * FR3, FR4 and FR5 **depends** on FR2.
+> * FR7 and FR8 **depends** on FR6.
+> * Alerting a contact (FR10) **depends on** Modifying the state of a person (FR9), so it will have a **lower priority** as we need to implement the former one.
+> * **Consult the statistics** (FR12) is the use case with the **lowest priority** as it will depend on the others.
 
 
 |         **WORKER**        |       **ITERATIONS**       |      **USE CASES**      |
