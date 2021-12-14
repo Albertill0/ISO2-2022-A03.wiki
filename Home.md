@@ -10,8 +10,6 @@ The aim of this wiki is to provide information about the project carried out dur
 - Pablo Valverde Soriano
 - Daniel López Martínez
 
-![](https://drive.google.com/uc?export=view&id=1yNpk6tmdlqVWLpqBIx4qpGfm67gKJLTS)
-
 ### Pages
 
 * [Iterations](https://github.com/Albertill0/ISO2-2022-A03/wiki/Iterations)
