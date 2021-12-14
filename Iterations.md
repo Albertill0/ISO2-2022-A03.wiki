@@ -95,26 +95,26 @@ Finally, we have **made the decision** of **spending a bit more time** in the re
 
 In order to establish each priority we concluded that the criteria applied is the next one:
 
-##### Identidication of different **Functional Requirements** (FR)
-> 1. Authentication (FR1)
-> 2. _Managing diseases_ (FR2, FR3, FR4, FR5) 
-> 3. _Managing campaigns_ (FR6, FR7, FR8)
-> 4. _Managing states of persons_ (FR9, FR10)
-> 5. _Managing vaccine supply_ (FR11)
-> 6. _Managing statistics_ (FR12)
+##### Identidication of different **Use Cases** (UC)
+> 1. Authentication (UC1)
+> 2. _Managing diseases_ (UC2, UC3, UC4, UC5) 
+> 3. _Managing campaigns_ (UC6, UC7, UC8)
+> 4. _Managing states of persons_ (UC9, UC10)
+> 5. _Managing vaccine supply_ (UC11)
+> 6. _Managing statistics_ (UC12)
 
 ##### How do we establish priorities?
-> * Those related to the addition of something to the system, like **adding a disease** (FR2), **adding a campaign** (FR3) or the **state of a person** (FR9) will have more priority than others.
+> * Those related to the addition of something to the system, like **adding a disease** (UC2), **adding a campaign** (UC3) or the **state of a person** (UC9) will have more priority than others.
 > * The next one are use-cases related to modify something like FR3.
 > * Last but not least, the possibility of deleting or consulting something, has the same priority.
 
 ##### Conclusions
-> * Obviously accessing the system (FR1) is the main requirement that must be implemented and will have the highest priority.
-> * FR2, FR6 and FR9 are on the second-tier because they are independent.
-> * FR3, FR4 and FR5 **depends** on FR2.
-> * FR7 and FR8 **depends** on FR6.
-> * Alerting a contact (FR10) **depends on** Modifying the state of a person (FR9), so it will have a **lower priority** as we need to implement the former one.
-> * **Consult the statistics** (FR12) is the use case with the **lowest priority** as it will depend on the others.
+> * Obviously accessing the system (UC1) is the main requirement that must be implemented and will have the highest priority.
+> * UC2, UC6 and UC9 are on the second-tier because they are independent.
+> * UC3, UC4 and UC5 **depends** on UC2.
+> * UC7 and UC8 **depends** on UC6.
+> * Alerting a contact (UC10) **depends on** Modifying the state of a person (FR9), so it will have a **lower priority** as we need to implement the former one.
+> * **Consult the statistics** (UC12) is the use case with the **lowest priority** as it will depend on the others.
 
 
 |         **WORKER**        |       **ITERATIONS**       |      **USE CASES**      |
