@@ -105,7 +105,7 @@ In order to establish each priority we concluded that the criteria applied is th
 
 ##### How do we establish priorities?
 > * Those related to the addition of something to the system, like **adding a disease** (UC2), **adding a campaign** (UC3) or the **state of a person** (UC9) will have more priority than others.
-> * The next one are use-cases related to modify something like FR3.
+> * The next one are use-cases related to modify something like UC3.
 > * Last but not least, the possibility of deleting or consulting something, has the same priority.
 
 ##### Conclusions
@@ -113,7 +113,7 @@ In order to establish each priority we concluded that the criteria applied is th
 > * UC2, UC6 and UC9 are on the second-tier because they are independent.
 > * UC3, UC4 and UC5 **depends** on UC2.
 > * UC7 and UC8 **depends** on UC6.
-> * Alerting a contact (UC10) **depends on** Modifying the state of a person (FR9), so it will have a **lower priority** as we need to implement the former one.
+> * Alerting a contact (UC10) **depends on** Modifying the state of a person (UC9), so it will have a **lower priority** as we need to implement the former one.
 > * **Consult the statistics** (UC12) is the use case with the **lowest priority** as it will depend on the others.
 
 
