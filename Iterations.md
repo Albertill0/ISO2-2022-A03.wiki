@@ -133,7 +133,9 @@ In order to establish each priority we concluded that the criteria applied is th
 |     FR12    | UC.12 |     5    |   6  |     7    |   14   |       16       |    4    |     47     |
 |             |       |          |      |          |        |                |         |     587    |
 
-We have also established which Iterations will be carried on by the different members of the team.
+#### Work Distribution.
+
+We have also established which Iterations will be carried on by the different members of the team. Whenever a member of the team is free to develop one iteration, he/she will be assigned to it.
 
 |         **WORKER**        |       **ITERATIONS**       |      **USE CASES**      |
 |:-------------------------:|:--------------------------:|:-----------------------:|
