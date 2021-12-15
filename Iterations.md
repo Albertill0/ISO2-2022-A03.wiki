@@ -17,7 +17,7 @@
 
 This is the inception phase. In this phase we are going to define the basic goals of the project. This phase will have a cost of 1000 €.
 
-First of all, it is neccessary to know __all__ the functional requirements 
+First of all, it is neccessary to know __all__ the functional requirements. 
 Once known the funcitonal requireents, it will be assimilated to one or several use case; an estimation of the efforts to achieve the results for the various disciplines (RADIT) will be produced; After that, we will priortizie  the use cases. 
 % in order to do a table containing the priorities and the estimated effort for every software engineering discipline (RADIT).
 
