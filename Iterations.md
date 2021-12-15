@@ -3,7 +3,7 @@
 # INTRODUCTION / ASSUMPTIONS
 
 * The developing team is composed of **6 persons with simillar skills and knowledge**(so fragmentation can be reduced by assigning tasks to various resources).
-* Every worker has similar skills, knowledge and competence. As a result every worker will have the **same cost**: 25€/h. % consider a review on this
+* Every worker has similar skills, knowledge and competence. As a result every worker will have the **same cost**: 25€/h.
 * Each of the members will work 40 hours per week.
 * The Life cycle that will be used is a combination of **iterative and incremental** (the development methodology is **UDP)**.
 * We estimate we will need **more less 2 months** to finish the proyect. The deadline will be **December 23th**.
