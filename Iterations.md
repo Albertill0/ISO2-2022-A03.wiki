@@ -56,9 +56,7 @@ As we stated days ago, every member has the same knowledge so we decided to have
 
 ## USE CASE DIAGRAM
 
-
 ![](https://drive.google.com/uc?export=view&id=13qCnhqjj4imlcdwDnTUtjXPlhUCl9Hri)
-
 
 ## CALENDAR
 
@@ -128,9 +126,7 @@ In order to establish each priority we concluded that the criteria applied is th
 
 ![](https://drive.google.com/uc?export=view&id=1znRPkfbonzMy9I-4pij3u7Qax6KRixHy)
 
-
 ![](https://drive.google.com/uc?export=view&id=1yNpk6tmdlqVWLpqBIx4qpGfm67gKJLTS)
-
 ![](https://drive.google.com/uc?export=view&id=1vHus671xvb_J_VbENyCsL2UGiA-yT66V)
 
 #### Relation Use Cases-Iterations
