@@ -39,8 +39,6 @@ Considerations regarding requirements capture:
 * At first we created two use-cases that were 'Add a vaccine' and 'Delete a vaccine', but after having another reading we realized that we only have one use-case related to adding a **'record vaccine supply'**. That is because we are going to manage the supplies of vaccines, we are not going to add a new vaccine or delete an existing one as this is not part of what we are required to do.
 * Same happened here with **Modify a campaign**, we are not required to do that so we deleted that FR.
 
-As we stated days ago, every member has the same knowledge so we decided to have the same salary of 25€/h, so the cost of the realization of these CU is 14,075.
-
 ### Calendar
 
 We have made a calendar so we can **keep track** of the different modules of the project. In order to create it, we have consider the **hours for each phase** of the **RADIT** cycle. We had **overlapped** different Iterations that can be done in **parallel** and we have assigned them to different workers. Each of the members of the project will work in a **complete Iteration**. The proyect begins to develop on **22 of November** and will finish on  the **13 of November**, so we have 1 extra week for the **Transition phase**.
