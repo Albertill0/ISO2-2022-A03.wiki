@@ -28,7 +28,7 @@ Once known the funcitonal requireents, it will be assimilated to one or several 
 * FR5. _List the diseases_ of the SESCAM database
 * FR6. _Add a campaign_
 * FR7. _Delete a campaign_
-* FR8._ List the catalog_ of campaign
+* FR8. _List the catalog_ of campaign
 * FR9. _Modify the state_ of a person
 * FR10. _Alert relatives_ of a contact
 * FR11. _Record vaccine supply_
