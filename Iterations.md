@@ -54,15 +54,15 @@ Considerations regarding requirements capture:
 
 As we stated days ago, every member has the same knowledge so we decided to have the same salary of 25€/h, so the cost of the realization of these CU is 14,075.
 
-## USE CASE DIAGRAM
+### Use Case Diagram
 
 ![](https://drive.google.com/uc?export=view&id=13qCnhqjj4imlcdwDnTUtjXPlhUCl9Hri)
 
-## CALENDAR
+### Calendar
 
 We have made a calendar so we can **keep track** of the different modules of the project. In order to create it, we have consider the **hours for each phase** of the **RADIT** cycle. We had **overlapped** different Iterations that can be done in **parallel** and we have assigned them to different workers. Each of the members of the project will work in a **complete Iteration**. The proyect begins to develop on **22 of November** and will finish on  the **13 of November**, so we have 1 extra week for the **Transition phase**.
 
-### Hours Estimation
+#### Hours Estimation
 
 Hours are estimated taking into account that:
 > 1. **Implementation** is usually the most tedious part and the one that takes more hours followed by the **design**.
@@ -78,11 +78,11 @@ So, we have some options to fix this problem:
 
 Finally, we have **made the decision** of **spending a bit more time** in the requirements stage to **reduce the risks** of having a failure in that step.
 
-### Assignation Of Priorities
+#### Assignation Of Priorities
 
 In order to establish each priority we concluded that the criteria applied is the next one:
 
-#### Identidication of different **Use Cases** (UC)
+##### Identidication of different **Use Cases** (UC)
 > 1. Authentication (UC1)
 > 2. _Managing diseases_ (UC2, UC3, UC4, UC5) 
 > 3. _Managing campaigns_ (UC6, UC7, UC8)
@@ -90,12 +90,12 @@ In order to establish each priority we concluded that the criteria applied is th
 > 5. _Managing vaccine supply_ (UC11)
 > 6. _Managing statistics_ (UC12)
 
-#### How do we establish priorities?
+##### How do we establish priorities?
 > * Those related to the addition of something to the system, like **adding a disease** (UC2), **adding a campaign** (UC3) or the **state of a person** (UC9) will have more priority than others.
 > * The next one are use-cases related to modify something like UC3.
 > * **Last but not least**, the possibility of deleting or consulting something, has the same priority.
 
-#### Conclusions
+##### Conclusions
 > * Obviously accessing the system (UC1) is the main requirement that must be implemented and will have the highest priority.
 > * UC2, UC6 and UC9 are on the second-tier because they are independent.
 > * UC3, UC4 and UC5 **depends** on UC2.
@@ -103,7 +103,7 @@ In order to establish each priority we concluded that the criteria applied is th
 > * Alerting a contact (UC10) **depends on** Modifying the state of a person (UC9), so it will have a **lower priority** as we need to implement the former one.
 > * **Consult the statistics** (UC12) is the use case with the **lowest priority** as it will depend on the others.
 
-#### Priorities Table
+##### Priorities Table
 
 
 | Requirement |   UC  | Priority | Reqs | Analysis | Design | Implementation | Testing | Hours x UC |
@@ -122,14 +122,14 @@ In order to establish each priority we concluded that the criteria applied is th
 |     FR12    | UC.12 |     5    |   6  |     7    |   14   |       16       |    4    |     47     |
 |             |       |          |      |          |        |                |         |     587    |
 
-### RADIT discipline - color map and Calendar
+#### RADIT discipline - color map and Calendar
 
 ![](https://drive.google.com/uc?export=view&id=1znRPkfbonzMy9I-4pij3u7Qax6KRixHy)
 
 ![](https://drive.google.com/uc?export=view&id=1yNpk6tmdlqVWLpqBIx4qpGfm67gKJLTS)
 ![](https://drive.google.com/uc?export=view&id=1vHus671xvb_J_VbENyCsL2UGiA-yT66V)
 
-#### Relation Use Cases-Iterations
+##### Relation Use Cases-Iterations
 
 For the development of the iterations (1 iteration is one use case), we will consider their priority and when they should start according to our calendar. If the priority and the start day is the same, then the use case with lower id will be a lower iteration number.
 
@@ -146,7 +146,7 @@ For the development of the iterations (1 iteration is one use case), we will con
 > * UC5: ITERATION 11
 > * UC12: ITERATION 12
 
-### Work Distribution.
+#### Work Distribution.
 
 We have also **established which Iterations** will be **carried on** by the different members of the team. **Whenever a member** of the team **is free** to develop one iteration, he/she will be assigned to it.
 
@@ -159,7 +159,7 @@ We have also **established which Iterations** will be **carried on** by the diff
 |   Pablo Valverde Soriano  | Iteration6 and Iteration12 | UseCase10 and UseCase12 |
 |   Daniel López Martínez   |  Iteration5 and Iteration9 |  UseCase11 and UseCase8 |
 
-### 4. VERSIONING MANAGEMENT
+#### 4. VERSIONING MANAGEMENT
 
 The final versioning of the project will be scheduled as the following:
 
