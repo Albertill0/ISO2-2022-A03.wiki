@@ -21,18 +21,18 @@ Once known the funcitonal requireents, it will be assimilated to one or several 
 
 ### Requirements
 
-* FR1. Authentication
-* FR2. Add a disease to SESCAM database
-* FR3. Modify a disease of the SESCAM database
-* FR4. Delete a disease to SESCAM database
-* FR5. List the diseases of the SESCAM database
-* FR6. Add a campaign
-* FR7. Delete a campaign
-* FR8. List the catalog of campaign
-* FR9. Modify the state of a person
-* FR10. Alert relatives of a contact
-* FR11. Record vaccine supply
-* FR12. Consult statistics about diseases, patients, vaccination campaign and vaccine
+* FR1. _Authentication_
+* FR2. _Add a disease_ to SESCAM database
+* FR3. _Modify a disease_ of the SESCAM database
+* FR4. _Delete a disease_ to SESCAM database
+* FR5. _List the diseases_ of the SESCAM database
+* FR6. _Add a campaign_
+* FR7. _Delete a campaign_
+* FR8._ List the catalog_ of campaign
+* FR9. _Modify the state_ of a person
+* FR10. _Alert relatives_ of a contact
+* FR11. _Record vaccine supply_
+* FR12. _Consult statistics_ about diseases, patients, vaccination campaign and vaccine
 
 Considerations regarding requirements capture: 
 * We arranged some conclusions about the **list of patients**. It should be **imported from and external agent**, so we decided to delete to use cases: add a patient and delete a patient (Those requirements don't depend on us).
