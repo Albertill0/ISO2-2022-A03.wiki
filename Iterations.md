@@ -149,23 +149,6 @@ We have also **established which Iterations** will be **carried on** by the diff
 |   Pablo Valverde Soriano  | Iteration6 and Iteration12 | UseCase10 and UseCase12 |
 |   Daniel López Martínez   |  Iteration5 and Iteration9 |  UseCase11 and UseCase8 |
 
-#### 4. VERSIONING MANAGEMENT
-
-The final versioning of the project will be scheduled as the following:
-
-> 1.0.0 FR1
-> 2.0.0 FR2
-> 2.1.0 FR3
-> 2.2.0 FR4
-> 2.3.0 FR5
-> 3.0.0 FR6
-> 3.1.0 FR7
-> 3.2.0 FR8
-> 4.0.0 FR9
-> 4.1.0 FR10
-> 5.0.0 FR11
-> 6.0.0 FR12
-
 ![](https://serving.photos.photobox.com/598141090645837f3b08e1f013e583ddf245d2f13d3fc5bacc54b383a88759617529c9c6.jpg)
 
 ## Iteration 1
