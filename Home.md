@@ -10,7 +10,7 @@ The aim of this wiki is to provide information about the project carried out dur
 - Pablo Valverde Soriano
 - Daniel López Martínez
 
-[url=https://ibb.co/bX7JDV2][img]https://i.ibb.co/SBJrGgd/Calendar-November.png[/img][/url]
+![a](https://ibb.co/bX7JDV2][img]https://i.ibb.co/SBJrGgd/Calendar-November.png)
 
 ### Pages
 
