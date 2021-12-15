@@ -34,8 +34,6 @@ Once known the funcitonal requireents, it will be assimilated to one or several 
 * FR11. Record vaccine supply
 * FR12. Consult statistics about diseases, patients, vaccination campaign and vaccine
 
-![](https://serving.photos.photobox.com/598141090645837f3b08e1f013e583ddf245d2f13d3fc5bacc54b383a88759617529c9c6.jpg)
-
 Considerations regarding requirements capture: 
 * We arranged some conclusions about the list of patients. It should be imported from and external agent, so we decided to delete to use cases: add a patient and delete a patient (Those requirements don't depend on us)
 * At first we created two use-cases that were 'Add a vaccine' and 'Delete a vaccine', but after having another reading we realized that we only have one use-case related to adding a 'record vaccine supply'. That is because we are going to manage the supplies of vaccines, we are not going to add a new vaccine or delete an existing one as this is not part of what we are required to do.
@@ -173,6 +171,8 @@ The final versioning of the project will be scheduled as the following:
 > 4.1.0 FR10
 > 5.0.0 FR11
 > 6.0.0 FR12
+
+![](https://serving.photos.photobox.com/598141090645837f3b08e1f013e583ddf245d2f13d3fc5bacc54b383a88759617529c9c6.jpg)
 
 ## Iteration 1
 
