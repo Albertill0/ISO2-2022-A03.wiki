@@ -37,7 +37,7 @@ Once known the funcitonal requireents, it will be assimilated to one or several 
 Considerations regarding requirements capture: 
 * We arranged some conclusions about the **list of patients**. It should be **imported from and external agent**, so we decided to delete to use cases: add a patient and delete a patient (Those requirements don't depend on us).
 * At first we created two use-cases that were 'Add a vaccine' and 'Delete a vaccine', but after having another reading we realized that we only have one use-case related to adding a **'record vaccine supply'**. That is because we are going to manage the supplies of vaccines, we are not going to add a new vaccine or delete an existing one as this is not part of what we are required to do.
-* Same happened here with Modify a campaign, we are not required to do that so we deleted that FR.
+* Same happened here with **Modify a campaign**, we are not required to do that so we deleted that FR.
 
 As we stated days ago, every member has the same knowledge so we decided to have the same salary of 25€/h, so the cost of the realization of these CU is 14,075.
 
