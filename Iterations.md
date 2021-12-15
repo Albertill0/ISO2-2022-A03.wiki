@@ -3,14 +3,13 @@
 # INTRODUCTION / ASSUMPTIONS
 
 * The developing team is composed of 6 persons with simillar skills and knowledge (so fragmentation can be reduced by assigning tasks to various resources).
-* Every worker has similar skills, knowledge and competence
-* Every worker will have the same cost: 25€/h. % consider a review on this
+* Every worker has **similar skills**, knowledge and competence. As a result every worker will have the same cost: 25€/h. % consider a review on this
 * Each of the members will work 40 hours per week.
-* The Life cycle that will be used is a combination of iterative and incremental (the development methodology is UDP).
-* We estimate we will need more less 2 months to finish the proyect. % Remember the deadline will be December 23th 
-* We are going to use MySQL database for storing all the data related with the proyect as we have previously experience with MYSQL Workbench.
+* The Life cycle that will be used is a combination of **iterative and incremental** (the development methodology is **UDP)**.
+* We estimate we will need **more less 2 months** to finish the proyect. % Remember the deadline will be December 23th 
+* We are going to use **MySQL database** for storing all the data related with the proyect as we have previously experience with MYSQL Workbench.
 * The programming language used will be java 8.
-* Visual Paradigm will be really useful for the proyect management as it will allow us to generate different diagrams and generate code automatically, so a lot of time and for hence cost will be saved.
+* **Visual Paradigm** will be really useful for the **project management** as it will allow us to generate different diagrams and generate code automatically, so a lot of time and for hence cost will be saved.
 
 # INCEPTION PHASE
 ## Iteration 0
