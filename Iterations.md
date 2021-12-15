@@ -54,7 +54,11 @@ Considerations regarding requirements capture:
 
 As we stated days ago, every member has the same knowledge so we decided to have the same salary of 25€/h, so the cost of the realization of these CU is 14,075.
 
-## Calendar
+## USE CASE DIAGRAM
+
+![](https://drive.google.com/uc?export=view&id=13qCnhqjj4imlcdwDnTUtjXPlhUCl9Hri)
+
+## CALENDAR
 
 We have made a calendar so we can **keep track** of the different modules of the project. In order to create it, we have consider the **hours for each phase** of the **RADIT** cycle. We had **overlapped** different Iterations that can be done in **parallel** and we have assigned them to different workers. Each of the members of the project will work in a **complete Iteration**. The proyect begins to develop on **22 of November** and will finish on  the **13 of November**, so we have 1 extra week for the **Transition phase**.
 
@@ -154,11 +158,6 @@ We have also **established which Iterations** will be **carried on** by the diff
 |  Alberto Quintana Algaba  | Iteration2 and Iteration11 |  UseCase2 and UseCase5  |
 |   Pablo Valverde Soriano  | Iteration6 and Iteration12 | UseCase10 and UseCase12 |
 |   Daniel López Martínez   |  Iteration5 and Iteration9 |  UseCase11 and UseCase8 |
-
-
-### 3. USE CASE DIAGRAM
-
-![](https://serving.photos.photobox.com/74416557e435ced747324372d814bc0066bd42c1b76eea6254a5319126d8d5451e4915bf.jpg)
 
 ### 4. VERSIONING MANAGEMENT
 
