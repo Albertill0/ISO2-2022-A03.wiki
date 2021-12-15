@@ -61,7 +61,7 @@ Finally, we have **made the decision** of **spending a bit more time** in the re
 
 #### Use Case Diagram
 
-![](https://drive.google.com/uc?export=view&id=13qCnhqjj4imlcdwDnTUtjXPlhUCl9Hri)
+[![Use-Case-Diagram.png](https://i.postimg.cc/CLD669S2/Use-Case-Diagram.png)](https://postimg.cc/PPX4C3Lb)
 
 #### Assignation Of Priorities
 
@@ -114,10 +114,10 @@ So, adding this to the cost of doing the **initial iteration(1000€)** plus the
 
 #### RADIT discipline - color map and Calendar
 
-![](https://drive.google.com/uc?export=view&id=1znRPkfbonzMy9I-4pij3u7Qax6KRixHy)
+[![RADIT.png](https://i.postimg.cc/1zy0Bj3D/RADIT.png)](https://postimg.cc/rDYtFgWp)
 
-![](https://drive.google.com/uc?export=view&id=1yNpk6tmdlqVWLpqBIx4qpGfm67gKJLTS)
-![](https://drive.google.com/uc?export=view&id=1vHus671xvb_J_VbENyCsL2UGiA-yT66V)
+[![Calendar-November.png](https://i.postimg.cc/CxqrXX0t/Calendar-November.png)](https://postimg.cc/PCdM86Pz)
+[![Calendar-December.png](https://i.postimg.cc/ZR7LCxZp/Calendar-December.png)](https://postimg.cc/XG55PFrY)
 
 ##### Relation Use Cases-Iterations
 
