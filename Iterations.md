@@ -150,8 +150,6 @@ We have also **established which Iterations** will be **carried on** by the diff
 |   Pablo Valverde Soriano  | Iteration6 and Iteration12 | UseCase10 and UseCase12 |
 |   Daniel López Martínez   |  Iteration5 and Iteration9 |  UseCase11 and UseCase8 |
 
-![](https://serving.photos.photobox.com/598141090645837f3b08e1f013e583ddf245d2f13d3fc5bacc54b383a88759617529c9c6.jpg)
-
 ## Iteration 1
 
 02/12/2021 - Andrés Castellanos Cantos
