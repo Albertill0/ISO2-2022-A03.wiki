@@ -123,18 +123,19 @@ We have made a calendar so we can **keep track** of the different modules of the
 
 For the **development of the iterations** (1 iteration is one use case), we will consider **their priority** and when they should start **according to our calendar**. If the priority and the start day is the same, then the use case with lower id will be a lower iteration number.
 
-> * UC1: ITERATION 1
-> * UC2: ITERATION 2
-> * UC6: ITERATION 3
-> * UC9: ITERATION 4
-> * UC11: ITERATION 5
-> * UC10: ITERATION 6
-> * UC3: ITERATION 7
-> * UC7: ITERATION 8
-> * UC8: ITERATION 9
-> * UC4: ITERATION 10
-> * UC5: ITERATION 11
-> * UC12: ITERATION 12
+
+> * ITERATION1 : UC1
+> * ITERATION2 : UC2
+> * ITERATION3 : UC6
+> * ITERATION4 : UC9
+> * ITERATION5 : UC11
+> * ITERATION6 : UC10
+> * ITERATION7 : UC3
+> * ITERATION8 : UC7
+> * ITERATION9 : UC8
+> * ITERATION10 : UC4
+> * ITERATION11 : UC5
+> * ITERATION12 : UC12
 
 #### Work Distribution.
 
