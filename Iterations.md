@@ -114,7 +114,7 @@ So, adding this to the cost of doing the **initial iteration(1000€)** plus the
 
 [![RADIT.png](https://i.postimg.cc/1zy0Bj3D/RADIT.png)](https://postimg.cc/rDYtFgWp)
 
-We have made a calendar so we can **keep track** of the different modules of the project. In order to create it, we have consider the **hours for each phase** of the **RADIT** cycle. We had **overlapped** different Iterations that can be done in **parallel** and we have assigned them to different workers. Each of the members of the project will work in a **complete Iteration**. The proyect begins to develop on **22 of November** and will finish on  the **13 of November**, so we have 1 extra week for the **Transition phase**. We can see in the calendar when every Use-Case should start to be developed.
+We have made a calendar so we can **keep track** of the different modules of the project. In order to create it, we have consider the **hours for each phase** of the **RADIT** cycle. We had **overlapped** different Iterations that can be done in **parallel** and we have assigned them to different workers. Each of the members of the project will work in a **complete Iteration**. The proyect begins to develop on **22 of November** and will finish on  the **13 of November**, so we have 1 extra week for the **Transition phase**. We can see in the calendar when every Use-Case should start to be developed. At the **begining of each line** and when a new Use-Case starts, we **print the Use-Case number** to **make easier the identification** of it.
 
 [![Calendar-November.png](https://i.postimg.cc/CxqrXX0t/Calendar-November.png)](https://postimg.cc/PCdM86Pz)
 [![Calendar-December.png](https://i.postimg.cc/ZR7LCxZp/Calendar-December.png)](https://postimg.cc/XG55PFrY)
