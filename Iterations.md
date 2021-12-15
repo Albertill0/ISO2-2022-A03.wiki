@@ -1,6 +1,6 @@
 **In this page, we are going to cover the different iterations that we are developing. Each use case will be realized into one and only one iteration.**
 
-# Introduction  / Assumptions
+# INTRODUCTION / ASSUMPTIONS
 
 * The developing team is composed of 6 persons with simillar skills and knowledge (so fragmentation can be reduced by assigning tasks to various resources).
 * Every worker has similar skills, knowledge and competence
