@@ -57,10 +57,6 @@ So, we have some options to fix this problem:
 
 Finally, we have **made the decision** of **spending a bit more time** in the requirements stage to **reduce the risks** of having a failure in that step.
 
-#### Use Case Diagram
-
-[![Use-Case-Diagram.png](https://i.postimg.cc/CLD669S2/Use-Case-Diagram.png)](https://postimg.cc/PPX4C3Lb)
-
 #### Assignation Of Priorities
 
 In order to establish each priority we concluded that the criteria applied is the next one:
@@ -72,6 +68,10 @@ In order to establish each priority we concluded that the criteria applied is th
 > 4. _Managing states of persons_ (UC9, UC10)
 > 5. _Managing vaccine supply_ (UC11)
 > 6. _Managing statistics_ (UC12)
+
+##### Use Case Diagram
+
+[![Use-Case-Diagram.png](https://i.postimg.cc/CLD669S2/Use-Case-Diagram.png)](https://postimg.cc/PPX4C3Lb)
 
 ##### How do we establish priorities?
 > * Those related to the addition of something to the system, like **adding a disease** (UC2), **adding a campaign** (UC3) or the **state of a person** (UC9) will have more priority than others.
