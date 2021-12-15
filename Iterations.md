@@ -105,7 +105,7 @@ In order to establish each priority we concluded that the criteria applied is th
 |     FR10    | UC.10 |     3    |   6  |     7    |   15   |       20       |    7    |     55     |
 |     FR11    | UC.11 |     2    |   5  |     6    |   14   |       18       |    5    |     48     |
 |     FR12    | UC.12 |     5    |   6  |     7    |   14   |       16       |    4    |     47     |
-|             |       |          |      |          |        |                |         |     587    |
+|             |       |          |      |          |        |                |         |  **587**   |
 
 
 After identifying the requirements and doing the table with the priorities we get **587 hours in total** for developing the whole project.
