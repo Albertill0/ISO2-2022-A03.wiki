@@ -121,7 +121,7 @@ We have made a calendar so we can **keep track** of the different modules of the
 
 ##### Relation Use Cases-Iterations
 
-For the development of the iterations (1 iteration is one use case), we will consider their priority and when they should start according to our calendar. If the priority and the start day is the same, then the use case with lower id will be a lower iteration number.
+For the **development of the iterations** (1 iteration is one use case), we will consider **their priority** and when they should start **according to our calendar**. If the priority and the start day is the same, then the use case with lower id will be a lower iteration number.
 
 > * UC1: ITERATION 1
 > * UC2: ITERATION 2
