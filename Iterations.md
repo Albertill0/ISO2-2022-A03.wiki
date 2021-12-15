@@ -19,10 +19,6 @@ In this phase we are going to define the basic goals of the project. This phase 
 First of all, it is neccessary to know __all__ the functional requirements. 
 Once known the funcitonal requireents, it will be assimilated to one or several use case; an **estimation of the efforts** to achieve the results for the various disciplines (RADIT) will be produced; After that, we will **prioritize** the different **use cases** in order to do a table containing the priorities and the estimated effort for **every software engineering discipline** (RADIT).
 
-After identifying the requirements and doing the table with the priorities we get 587 hours in total for developing the whole project.
-The cost of doing the use cases will be up to 14.075 euros(25*563).
-So, adding this to the cost of doing this iteration(1000€) plus the cost of the last iteration(2000€), we get the cost of the whole project is 17,075€.
-
 ### 1. Requirements
 
 * FR1. Authentication
@@ -118,6 +114,11 @@ In order to establish each priority we concluded that the criteria applied is th
 |     FR11    | UC.11 |     2    |   5  |     6    |   14   |       18       |    5    |     48     |
 |     FR12    | UC.12 |     5    |   6  |     7    |   14   |       16       |    4    |     47     |
 |             |       |          |      |          |        |                |         |     587    |
+
+
+After identifying the requirements and doing the table with the priorities we get **587 hours in total** for developing the whole project.
+The cost of doing the use cases will be up to **14.675 euros(25*587)**.
+So, adding this to the cost of doing the **initial iteration(1000€)** plus the cost of the **last iteration (2000€)**, we get the cost of the **whole project is 17,675€**.
 
 #### RADIT discipline - color map and Calendar
 
