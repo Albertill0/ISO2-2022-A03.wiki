@@ -35,13 +35,9 @@ Once known the funcitonal requireents, it will be assimilated to one or several 
 * FR12. Consult statistics about diseases, patients, vaccination campaign and vaccine
 
 Considerations regarding requirements capture: 
-* We arranged some conclusions about the list of patients. It should be imported from and external agent, so we decided to delete to use cases: add a patient and delete a patient (Those requirements don't depend on us)
-* At first we created two use-cases that were 'Add a vaccine' and 'Delete a vaccine', but after having another reading we realized that we only have one use-case related to adding a 'record vaccine supply'. That is because we are going to manage the supplies of vaccines, we are not going to add a new vaccine or delete an existing one as this is not part of what we are required to do.
+* We arranged some conclusions about the **list of patients**. It should be **imported from and external agent**, so we decided to delete to use cases: add a patient and delete a patient (Those requirements don't depend on us).
+* At first we created two use-cases that were 'Add a vaccine' and 'Delete a vaccine', but after having another reading we realized that we only have one use-case related to adding a **'record vaccine supply'**. That is because we are going to manage the supplies of vaccines, we are not going to add a new vaccine or delete an existing one as this is not part of what we are required to do.
 * Same happened here with Modify a campaign, we are not required to do that so we deleted that FR.
-
-### 2. PRIORITIES TABLE
-
-![](https://serving.photos.photobox.com/197437505bf012c7c8b2969d32b484850e3fbde3f439b65b1ce6280a6b67d74a9616d8ec.jpg)
 
 As we stated days ago, every member has the same knowledge so we decided to have the same salary of 25€/h, so the cost of the realization of these CU is 14,075.
 
