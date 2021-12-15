@@ -61,7 +61,7 @@ Finally, we have **made the decision** of **spending a bit more time** in the re
 
 In order to establish each priority we concluded that the criteria applied is the next one:
 
-##### Identidication of different **Use Cases** (UC)
+##### Identification of different **Use Cases** (UC)
 > 1. Authentication (UC1)
 > 2. _Managing diseases_ (UC2, UC3, UC4, UC5) 
 > 3. _Managing campaigns_ (UC6, UC7, UC8)
