@@ -19,7 +19,7 @@ In this phase we are going to define the basic goals of the project. This phase 
 First of all, it is neccessary to know __all__ the functional requirements. 
 Once known the funcitonal requireents, it will be assimilated to one or several use case; an **estimation of the efforts** to achieve the results for the various disciplines (RADIT) will be produced; After that, we will **prioritize** the different **use cases** in order to do a table containing the priorities and the estimated effort for **every software engineering discipline** (RADIT).
 
-###1Requirements
+### Requirements
 
 * FR1. Authentication
 * FR2. Add a disease to SESCAM database
