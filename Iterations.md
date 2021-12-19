@@ -40,6 +40,10 @@ Considerations regarding requirements capture:
 * At first we created two use-cases that were 'Add a vaccine' and 'Delete a vaccine', but after having another reading we realized that we only have one use-case related to adding a **'record vaccine supply'**. That is because we are going to manage the supplies of vaccines, we are not going to add a new vaccine or delete an existing one as this is not part of what we are required to do.
 * Same happened here with **Modify a campaign**, we are not required to do that so we deleted that FR.
 
+#### Use Case Diagram
+
+[![Use-Case-Diagram.png](https://i.postimg.cc/bJXqsBFM/Use-Case-Diagram.png)](https://postimg.cc/5HmhrnJq)
+
 ### Calendar
 
 #### Hours Estimation
@@ -69,10 +73,6 @@ In order to establish each priority we concluded that the criteria applied is th
 > 4. _Managing states of persons_ (UC9, UC10)
 > 5. _Managing vaccine supply_ (UC11)
 > 6. _Managing statistics_ (UC12)
-
-##### Use Case Diagram
-
-[![Use-Case-Diagram.png](https://i.postimg.cc/CLD669S2/Use-Case-Diagram.png)](https://postimg.cc/PPX4C3Lb)
 
 ##### How do we establish priorities?
 > * Those related to the addition of something to the system, like **adding a disease** (UC2), **adding a campaign** (UC3) or the **state of a person** (UC9) will have more priority than others.
