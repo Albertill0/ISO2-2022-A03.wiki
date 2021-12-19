@@ -51,6 +51,18 @@ The whole team has reunited today. We discussed about the different use-cases do
 
 # 13/12/2021 
 
-In today's session  during the presential lesson we have adopted the following chamges:
+In today's session  during the presential lesson we have adopted the following changes:
 * Reviewing and editing the corresponding sections of the Wiki, remodeling all Iteration 0, that was linked in a document. Work done by Alberto Quintana and Andrés Castellanos
 * Reviewing and editing all diagrams of all uses cases. Work done by Carlos Pulido and Alejandro Gálvez.
+
+# 14/12/2021 
+
+Carlos and Alejandro did a meeting to fix some of the diagrams that they could not finish last day and to fix some minor errors in some use-cases implementations.
+Also, as we realized on 13th that we had made mistakes doing Pull&Requests, they tried to fix these errors, however, their inexperience on Github lead us to more errors so they decided to wait until next day and ask the teacher for any tip.
+
+# 15/12/2021 
+
+Today we had a meeting during lab session to try to fix those errors we mentioned yesterday.
+Finally, we decided that it was better to delete all branches created for any iteration and create them again to eventually do all Pull&Requests in their correct way.
+We also realized that we had commited some errors on issues as some people did not close them when they were due to and we also had created some of them by error.
+Same happened here with projects.
