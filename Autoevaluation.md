@@ -15,7 +15,7 @@ Carlos and Alejandro spent some time in a meeting trying to do this until finall
 To conclude, we think that our work was more or less well planned, however, once we finished the planification, people got relaxed as they thought it was all mainly finished. This, together with an inexperienced use of GitHub lead us to make some errors that, nevertheless, had helped us a lot to learn about creating software.
 
 --------
-
+# Each-Student self-autoevaluation
 |Nombre|Valoración Personal|Nota Personal|
 |-----------------------|----------------|---------|
 |Carlos Pulido Hernández|*Insertar Valoración Aquí*|*Insertar Valoración Aquí*|
