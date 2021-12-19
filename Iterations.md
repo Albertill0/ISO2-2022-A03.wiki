@@ -16,8 +16,9 @@
 
 In this phase we are going to define the basic goals of the project. This phase will have a **cost of 1000€**.
 
-First of all, it is neccessary to know __all__ the functional requirements. 
-Once known the funcitonal requireents, it will be assimilated to one or several use case; an **estimation of the efforts** to achieve the results for the various disciplines (RADIT) will be produced; After that, we will **prioritize** the different **use cases** in order to do a table containing the priorities and the estimated effort for **every software engineering discipline** (RADIT).
+First of all, it is neccessary to know __all__ the functional requirements.
+
+Once known the funcitonal requirements, it will be assimilated to one or several use case; an **estimation of the efforts** to achieve the results for the various disciplines (RADIT) will be produced; After that, we will **prioritize** the different **use cases** in order to do a table containing the priorities and the estimated effort for **every software engineering discipline** (RADIT).
 
 ### Requirements
 
@@ -155,7 +156,7 @@ We have also **established which Iterations** will be **carried on** by the diff
 
 02/12/2021 - Andrés Castellanos Cantos
 
-This iteration is related to Use-Case 1, where user logs into de system. Clicking on the link will allow yo to access to the diagram. **[VP Diagram IT 1](https://drive.google.com/drive/folders/15JDLnRcwfdfV9QvaUT9-_OQz6Alf6pd_)**
+This iteration is related to Use-Case 1, where user logs into de system. Clicking on the link will allow yo to access to the diagram. **[VP Diagram IT 1](https://drive.google.com/file/d/1mXUEm6k-4oZAjQHPDsNHHRri90M1ggbr/view?usp=sharing)**
 
 
 ## Iteration 2 
@@ -163,7 +164,7 @@ This iteration is related to Use-Case 1, where user logs into de system. Clickin
 
 This iteration is related to Use-Case 2.
 This use-case adds a new disease to the database if does not exist yes.
-If you click **[VP Diagrams Iteration 2](https://drive.google.com/file/d/1Mgaw5enopEoqQokkqcZ1DxZ-26uAq7Av/view?usp=sharing)** you can see the different diagrams related to this iteration's use-case. Click **[Implementation of Use-case 2](https://drive.google.com/drive/folders/1GMPlwu2J5sTUfAUZresSpGJqNfUY3_BP?usp=sharing)** to see the implementation of the Use-case.
+If you click **[VP Diagrams Iteration 2](https://drive.google.com/file/d/1AHLdimqPyV7w40jmMj5bTfgaQgPwyPJp/view?usp=sharing)** you can see the different diagrams related to this iteration's use-case. Click **[Implementation of Use-case 2](https://drive.google.com/drive/folders/1GMPlwu2J5sTUfAUZresSpGJqNfUY3_BP?usp=sharing)** to see the implementation of the Use-case.
 
 ## Iteration 3
 
@@ -214,7 +215,7 @@ The Use case 3 is to modify a disease from the SESCAM database. The actor respon
 
 Note: Throughout the project we have realized that is not even worth it to split the use case "maintenance of infectious diseases" in different use cases (add, modify, delete and list) as they are just really similar and it's simpler to add a new method to the class diagram instead of doing again whole class diagram but modifying one method. At least, we have consider the fact of doing first the add use case, and once it was implemented we started iterating with the use cases of modify, delete and list so we can reuse this diagram and perform small changes on it for obtaining the new diagrams.
 
-**[VP Diagrams Iteration 7](https://drive.google.com/file/d/1CN9fdo9jasdf6omUgvxKjk8TEB1dnd8I/view?usp=sharing)**
+**[VP Diagrams Iteration 7](https://drive.google.com/file/d/10useIU9aYVZtuHh-IgeNafOZoOXVi6sN/view?usp=sharing)**
 
 
 ## Iteration 8
@@ -256,7 +257,7 @@ If you want to see the Visual Paradigm diagram, click on the following option. *
 29/11/2021 - Alberto Quintana Algaba
 
 This iteration reflects the RADIT process of Use-case 5
-This use-case aims to list, if possible, all existing diseases from the database. By clicking **[here](https://drive.google.com/file/d/12EIREKqRtwUyRF-e98M0o9_NYY7Sj9ZY/view?usp=sharing)** you can access to the Visual Paradigm Diagrams.
+This use-case aims to list, if possible, all existing diseases from the database. By clicking **[here](https://drive.google.com/file/d/1WqT1tRWgzfKO7L5xWEsjzZs-_0kLowGc/view?usp=sharing)** you can access to the Visual Paradigm Diagrams.
 If you want to access to the implementation code of this iteration you can do it by clicking  **[code implementation](https://drive.google.com/drive/folders/1V_bwGvtx_3rkeZ3our9xWRX83UvXSov2?usp=sharing)**
 
 ## Iteration 12
