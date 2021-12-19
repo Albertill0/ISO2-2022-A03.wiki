@@ -42,7 +42,7 @@ Considerations regarding requirements capture:
 
 #### Use Case Diagram
 
-[![Use-Case-Diagram.png](https://i.postimg.cc/bJXqsBFM/Use-Case-Diagram.png)](https://postimg.cc/5HmhrnJq)
+[![Use-Case-Diagram.png](https://i.postimg.cc/fWJ16K2S/Use-Case-Diagram.png)](https://postimg.cc/vDwPnWdG)
 
 ### Calendar
 
