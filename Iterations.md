@@ -164,7 +164,7 @@ This iteration is related to Use-Case 1, where user logs into de system. Clickin
 
 This iteration is related to Use-Case 2.
 This use-case adds a new disease to the database if does not exist yes.
-If you click **[VP Diagrams Iteration 2](https://drive.google.com/file/d/1AHLdimqPyV7w40jmMj5bTfgaQgPwyPJp/view?usp=sharing)** you can see the different diagrams related to this iteration's use-case. Click **[Implementation of Use-case 2](https://drive.google.com/drive/folders/1GMPlwu2J5sTUfAUZresSpGJqNfUY3_BP?usp=sharing)** to see the implementation of the Use-case.
+If you click **[VP Diagrams Iteration 2](https://drive.google.com/file/d/1AHLdimqPyV7w40jmMj5bTfgaQgPwyPJp/view?usp=sharing)** you can see the different diagrams related to this iteration's use-case.
 
 ## Iteration 3
 
@@ -258,7 +258,6 @@ If you want to see the Visual Paradigm diagram, click on the following option. *
 
 This iteration reflects the RADIT process of Use-case 5
 This use-case aims to list, if possible, all existing diseases from the database. By clicking **[here](https://drive.google.com/file/d/1WqT1tRWgzfKO7L5xWEsjzZs-_0kLowGc/view?usp=sharing)** you can access to the Visual Paradigm Diagrams.
-If you want to access to the implementation code of this iteration you can do it by clicking  **[code implementation](https://drive.google.com/drive/folders/1V_bwGvtx_3rkeZ3our9xWRX83UvXSov2?usp=sharing)**
 
 ## Iteration 12
 
