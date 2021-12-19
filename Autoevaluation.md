@@ -14,12 +14,12 @@ Carlos and Alejandro spent some time in a meeting trying to do this until finall
 
 To conclude, we think that our work was more or less well planned, however, once we finished the planification, people got relaxed as they thought it was all mainly finished. This, together with an inexperienced use of GitHub lead us to make some errors that, nevertheless, had helped us a lot to learn about creating software.
 
-
+--
 |Nombre|Valoración Personal|Nota Personal|
 |-----------------------|----------------|---------|
 |Carlos Pulido Hernández|*Insertar Valoración Aquí*|*Insertar Valoración Aquí*|
 |Alejandro Gálvez Ruiz|*Insertar Valoración Aquí*|*Insertar Valoración Aquí*|
 |Andrés Castellanos Cantos|*Insertar Valoración Aquí*|*Insertar Valoración Aquí*|
-|Alberto Quintana Algaba|"Mi participación con el grupo para este proyecto ha sido la esperada y he trabajado como uno más. He asistido a todas las reuniones y he cooperado en lo que se necesitaba. Como crítica personal, me ha pasado como a compañeros de otros grupos o incluso del mío: mi problema ha sido hacer cosas sin saber si está bien y continuando con el trabajo arrastrando todo posible error. Estos problemas se asocian con el uso de GitHub a la hora de trabajar con las 'branches' o a la hora de seguir el calendario en la elaboración de mis iteraciones. Supongo que estos errores eran "esperados" y el trabajo se podría evaluar como bueno."|7|
+|Alberto Quintana Algaba|"My grade of participation with my group for this project was expected and I worked with my teammates as one more. I attended all meetings and cooperated with them in anything they needed. Taking into account my own autoevaluation, I commited errors that other partners from outter or inner in my group also commited: I continued with my tasks with the uncertain of their correctness so I dragged many errors at the end of my iterations. Those were problems associated to GitHub use, 'branch' creations or the tracking of the calendar scheduled. Despite the problems, I think they were "expected" in some way for unexperienced pupils so the work could be marked as good at the end."|7|
 |Pablo Valverde Soriano|*Insertar Valoración Aquí*|*Insertar Valoración Aquí*|
 |Daniel López Martinez|*Insertar Valoración Aquí*|*Insertar Valoración Aquí*|
