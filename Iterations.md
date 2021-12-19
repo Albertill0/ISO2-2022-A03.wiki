@@ -11,7 +11,6 @@
 * The programming language used will be java 8.
 * **Visual Paradigm** will be really useful for the **project management** as it will allow us to generate different diagrams and generate code automatically, so a lot of time and for hence cost will be saved.
 
-# INCEPTION PHASE
 ## Iteration 0
 
 In this phase we are going to define the basic goals of the project. This phase will have a **cost of 1000€**.
