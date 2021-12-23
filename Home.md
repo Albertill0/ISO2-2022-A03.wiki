@@ -15,4 +15,6 @@ The aim of this wiki is to provide information about the project carried out dur
 
 * [Iterations](https://github.com/Albertill0/ISO2-2022-A03/wiki/Iterations)
 * [Meetings](https://github.com/Albertill0/ISO2-2022-A03/wiki/Meetings)
+* [Configuration Management](https://github.com/Albertill0/ISO2-2022-A03/wiki/Configuration-Management)
+* [Autoevaluation](https://github.com/Albertill0/ISO2-2022-A03/wiki/Autoevaluation)
 * [VISUAL PARADIGM](https://github.com/Albertill0/ISO2-2022-A03/wiki/VISUAL-PARADIGM)
