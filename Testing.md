@@ -4,4 +4,4 @@ Some problems (specifically 3) have been solved and we have also defined a test 
 
 [Problem 2](https://github.com/CarlosPulidoHernandez/ISO2-2021-Testing-P2)
 
-[Problem 3]
+[Problem 3](https://github.com/pavalso/ISO2-2021-A03-Testing-P3)
